@@ -56,6 +56,19 @@ def self_exec_cmd(*args: str) -> list[str]:
     return [sys.executable, "-m", "opticslab", *args]
 
 
+def enable_asset_imports() -> None:
+    """Allow importing bundled raw Python physics/scoring modules inside Nuitka standalone binaries."""
+    import importlib.machinery
+
+    if importlib.machinery.PathFinder not in sys.meta_path:
+        sys.meta_path.append(importlib.machinery.PathFinder)
+    ff_hook = importlib.machinery.FileFinder.path_hook(
+        (importlib.machinery.SourceFileLoader, importlib.machinery.SOURCE_SUFFIXES)
+    )
+    sys.path_hooks.append(ff_hook)
+    sys.path_importer_cache.clear()
+
+
 def load_manifest(split: str = "eval200") -> dict:
     """Load task manifest by split name ('eval200', 'train800', 'smoke3', 'lite200') or file path."""
     if split == "smoke3":

@@ -8,7 +8,7 @@ from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
-from .paths import EVAL1000_DIR, EVAL300_DIR, load_hard_topics, load_manifest
+from .paths import EVAL1000_DIR, EVAL300_DIR, enable_asset_imports, load_hard_topics, load_manifest
 
 TOPIC_NAMES = {
     "T1": "Chirped-SFG Narrowband Probe",
@@ -35,6 +35,7 @@ TOPIC_NAMES = {
 
 
 def _load_canonical_modules():
+    enable_asset_imports()
     for d in (str(EVAL1000_DIR), str(EVAL300_DIR)):
         if d not in sys.path:
             sys.path.insert(0, d)
