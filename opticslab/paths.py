@@ -56,17 +56,44 @@ def self_exec_cmd(*args: str) -> list[str]:
     return [sys.executable, "-m", "opticslab", *args]
 
 
+class _AssetDirFinder:
+    """Minimal MetaPathFinder that loads bundled raw `.py` physics/scoring modules from `sys.path`.
+
+    Nuitka standalone disables standard filesystem PathFinder lookups by default; appending
+    this finder at the end of `sys.meta_path` keeps compiled stdlib/numpy/scipy/opticslab fast
+    while allowing dynamic imports of bundled `assets/bench/**` and `assets/vendor/**` modules.
+    """
+
+    def find_spec(self, fullname: str, path=None, target=None):
+        import importlib.util
+
+        rel = fullname.replace(".", os.sep)
+        search_dirs = list(path) if path is not None else list(sys.path)
+        for base in search_dirs:
+            if not base or not isinstance(base, str):
+                continue
+            cand_py = os.path.join(base, rel + ".py")
+            if os.path.isfile(cand_py):
+                return importlib.util.spec_from_file_location(fullname, cand_py)
+            cand_pkg = os.path.join(base, rel, "__init__.py")
+            if os.path.isfile(cand_pkg):
+                return importlib.util.spec_from_file_location(
+                    fullname,
+                    cand_pkg,
+                    submodule_search_locations=[os.path.join(base, rel)],
+                )
+        return None
+
+
+_ASSET_FINDER_INSTALLED = False
+
+
 def enable_asset_imports() -> None:
     """Allow importing bundled raw Python physics/scoring modules inside Nuitka standalone binaries."""
-    import importlib.machinery
-
-    if importlib.machinery.PathFinder not in sys.meta_path:
-        sys.meta_path.append(importlib.machinery.PathFinder)
-    ff_hook = importlib.machinery.FileFinder.path_hook(
-        (importlib.machinery.SourceFileLoader, importlib.machinery.SOURCE_SUFFIXES)
-    )
-    sys.path_hooks.append(ff_hook)
-    sys.path_importer_cache.clear()
+    global _ASSET_FINDER_INSTALLED
+    if not _ASSET_FINDER_INSTALLED:
+        sys.meta_path.append(_AssetDirFinder())
+        _ASSET_FINDER_INSTALLED = True
 
 
 def load_manifest(split: str = "eval200") -> dict:
