@@ -42,6 +42,16 @@ def is_compiled_binary() -> bool:
 def self_exec_cmd(*args: str) -> list[str]:
     """Return command vector to re-invoke this CLI (works in both source and Nuitka onefile)."""
     if is_compiled_binary():
+        # In Nuitka --onefile, sys.executable points to `<cache>/python` (virtual),
+        # while the real unpacked binary is `<cache>/*.bin` (instant startup, zero re-extract).
+        cache_dir = Path(sys.executable).resolve().parent
+        if cache_dir.is_dir():
+            for cand in sorted(cache_dir.glob("*.bin")):
+                if cand.is_file() and os.access(cand, os.X_OK):
+                    return [str(cand), *args]
+        argv0 = os.path.abspath(sys.argv[0])
+        if os.path.isfile(argv0) and os.access(argv0, os.X_OK):
+            return [argv0, *args]
         return [sys.executable, *args]
     return [sys.executable, "-m", "opticslab", *args]
 

@@ -22,7 +22,9 @@ echo "[build_binary] Nuitka: $("$PYTHON_BIN" -m nuitka --version | head -n 1)"
 
 cd "$ROOT"
 
-rm -rf "$OUT_DIR/__main__.build" "$OUT_DIR/__main__.dist" "$OUT_DIR/__main__.onefile-build"
+if [[ "${CLEAN_BUILD:-0}" == "1" ]]; then
+  rm -rf "$OUT_DIR/__main__.build" "$OUT_DIR/__main__.dist" "$OUT_DIR/__main__.onefile-build"
+fi
 
 "$PYTHON_BIN" -m nuitka \
   --onefile \
@@ -35,14 +37,23 @@ rm -rf "$OUT_DIR/__main__.build" "$OUT_DIR/__main__.dist" "$OUT_DIR/__main__.one
   --output-filename="$OUT_NAME" \
   --include-package=opticslab \
   --include-module=opticslab._nuitka_preload \
-  --include-data-dir="$ROOT/opticslab/assets=opticslab/assets" \
+  --include-raw-dir="$ROOT/opticslab/assets=opticslab/assets" \
   --nofollow-import-to="*.tests" \
   --nofollow-import-to="numpy.tests" \
   --nofollow-import-to="numpy.testing.tests" \
   --nofollow-import-to="scipy.tests" \
+  --nofollow-import-to="scipy.stats" \
+  --nofollow-import-to="scipy.io" \
+  --nofollow-import-to="scipy.cluster" \
+  --nofollow-import-to="scipy.odr" \
   --nofollow-import-to=sympy \
   --nofollow-import-to=mpmath \
   --nofollow-import-to=pandas \
+  --nofollow-import-to=pydantic \
+  --nofollow-import-to=pydantic_core \
+  --nofollow-import-to=openai \
+  --nofollow-import-to=httpx \
+  --nofollow-import-to=anyio \
   --nofollow-import-to=PIL \
   --nofollow-import-to=torch \
   --nofollow-import-to=numba \
