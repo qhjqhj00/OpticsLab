@@ -42,7 +42,6 @@ fi
   --nofollow-import-to="numpy.tests" \
   --nofollow-import-to="numpy.testing.tests" \
   --nofollow-import-to="scipy.tests" \
-  --nofollow-import-to="scipy.stats" \
   --nofollow-import-to="scipy.io" \
   --nofollow-import-to="scipy.cluster" \
   --nofollow-import-to="scipy.odr" \
