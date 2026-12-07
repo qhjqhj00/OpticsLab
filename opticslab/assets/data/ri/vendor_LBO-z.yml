@@ -1,0 +1,11 @@
+# local entry in refractiveindex.info format (formula 4), transcribed from vendor datasheets
+REFERENCES: |
+    Crylink, LBO crystal page, https://www.laser-crylink.com/laser-products/nonlinear-crystal/lbo/ (retrieved 2026-11-18; λ in µm)
+    United Crystals, Properties of LBO, https://unitedcrystals.com/LBOProp.html (identical coefficients)
+    Neither page states the temperature or cites a primary source (often attributed to Kato; unconfirmed).
+COMMENTS: |
+    LiB3O5 n_z (n_x < n_y < n_z). Validity range not stated; treated as 0.25-1.6 µm with self-checks.
+DATA:
+  - type: formula 4
+    wavelength_range: 0.25 1.6
+    coefficients: 2.586179 0.013099 0 0.011893 1 0 0 0 1 -0.017968 2 -2.26e-4 4

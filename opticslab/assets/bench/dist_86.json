@@ -1,0 +1,102 @@
+{
+ "untuned": 1.7687464577975334,
+ "untuned_stress": 26.569116467927717,
+ "tuned": 1.7687464577975334,
+ "tuned_dG": 0.0,
+ "tuned_stress": 2.784065130570525,
+ "tuned_stress_dG": -3.0,
+ "scan": [
+  [
+   -6.0,
+   4.545981809760026,
+   4.41528614853208
+  ],
+  [
+   -5.0,
+   4.0371749456753605,
+   3.8983458842158143
+  ],
+  [
+   -4.5,
+   3.7785049096273724,
+   3.6060706970116976
+  ],
+  [
+   -4.0,
+   3.51404977478281,
+   3.3226914749284333
+  ],
+  [
+   -3.5,
+   3.2379278987282305,
+   3.051552101649577
+  ],
+  [
+   -3.0,
+   2.9610156937208862,
+   2.784065130570525
+  ],
+  [
+   -2.0,
+   2.439766055911605,
+   26.999404099170835
+  ],
+  [
+   -1.0,
+   2.012869814373213,
+   26.727487382429292
+  ],
+  [
+   -0.5,
+   1.8695140360274916,
+   26.635600895924046
+  ],
+  [
+   0.0,
+   1.7687464577975334,
+   26.569116467927717
+  ]
+ ],
+ "scan_errors": [
+  [
+   2.0,
+   "an arm no longer reaches the crystal: ['B']"
+  ],
+  [
+   4.0,
+   "an arm no longer reaches the crystal: ['B']"
+  ],
+  [
+   6.0,
+   "an arm no longer reaches the crystal: ['B']"
+  ],
+  [
+   8.0,
+   "an arm no longer reaches the crystal: ['B']"
+  ],
+  [
+   10.0,
+   "an arm no longer reaches the crystal: ['B']"
+  ],
+  [
+   12.0,
+   "an arm no longer reaches the crystal: ['B']"
+  ],
+  [
+   14.0,
+   "an arm no longer reaches the crystal: ['B']"
+  ],
+  [
+   0.5,
+   "an arm no longer reaches the crystal: ['B']"
+  ],
+  [
+   1.0,
+   "an arm no longer reaches the crystal: ['B']"
+  ]
+ ],
+ "invalid": [],
+ "naive": 70.89665492241208,
+ "naive_stress": 70.89665492249333,
+ "sec": 798
+}

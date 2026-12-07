@@ -1,0 +1,128 @@
+{
+ "seed": 84,
+ "port": "uncompressed",
+ "optics": [
+  {
+   "id": "BS",
+   "item": "beamsplitter_50_50",
+   "x": -1000,
+   "y": -300.0,
+   "normal_deg": 135.001,
+   "settings": {}
+  },
+  {
+   "id": "MB",
+   "item": "mirror_1in",
+   "x": -1000,
+   "y": 450.0,
+   "normal_deg": -44.94,
+   "settings": {}
+  },
+  {
+   "id": "AG1",
+   "item": "grating_1600lpmm_100x50",
+   "x": 850.0,
+   "y": -300.0,
+   "normal_deg": -112.632,
+   "settings": {}
+  },
+  {
+   "id": "AG2",
+   "item": "grating_1600lpmm_100x50",
+   "x": 78.7,
+   "y": -592.7,
+   "normal_deg": 67.364,
+   "settings": {}
+  },
+  {
+   "id": "ARF",
+   "item": "roof_mirror",
+   "x": 478.7,
+   "y": -594.2,
+   "normal_deg": 179.794,
+   "settings": {}
+  },
+  {
+   "id": "BG1",
+   "item": "grating_1600lpmm_100x50",
+   "x": 850.0,
+   "y": 445.9,
+   "normal_deg": 247.285,
+   "settings": {}
+  },
+  {
+   "id": "BG2",
+   "item": "grating_1600lpmm_100x50",
+   "x": -77.1,
+   "y": 94.2,
+   "normal_deg": 67.318,
+   "settings": {}
+  },
+  {
+   "id": "BRF",
+   "item": "roof_mirror",
+   "x": 322.9,
+   "y": 92.7,
+   "normal_deg": 179.776,
+   "settings": {}
+  },
+  {
+   "id": "PA",
+   "item": "pickoff_D_halfin",
+   "x": 680.0,
+   "y": -300.0,
+   "normal_deg": -44.979,
+   "settings": {}
+  },
+  {
+   "id": "U1",
+   "item": "mirror_1in",
+   "x": 679.4,
+   "y": -621.3,
+   "normal_deg": 44.963,
+   "settings": {}
+  },
+  {
+   "id": "U2",
+   "item": "mirror_1in",
+   "x": 759.4,
+   "y": -621.2,
+   "normal_deg": 135.012,
+   "settings": {}
+  },
+  {
+   "id": "PB",
+   "item": "pickoff_D_halfin",
+   "x": 640.0,
+   "y": 446.2,
+   "normal_deg": -35.416,
+   "settings": {}
+  },
+  {
+   "id": "MA1",
+   "item": "mirror_1in",
+   "x": 758.7,
+   "y": 235.0,
+   "normal_deg": -135.175,
+   "settings": {}
+  },
+  {
+   "id": "MB1",
+   "item": "mirror_1in",
+   "x": 700.2,
+   "y": 275.1,
+   "normal_deg": 145.156,
+   "settings": {}
+  },
+  {
+   "id": "X",
+   "item": "BBO_typeI_1.0mm_cut23.4",
+   "x": -900.0,
+   "y": 246.7,
+   "normal_deg": -0.406,
+   "settings": {
+    "tilt_deg": 0.0400000000000017
+   }
+  }
+ ]
+}

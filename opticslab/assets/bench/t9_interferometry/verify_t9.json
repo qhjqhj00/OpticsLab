@@ -1,0 +1,47 @@
+[
+ {
+  "name": "V1 catalog spot values",
+  "ok": true,
+  "detail": "FS 1.45266, N-BK7 1.51002"
+ },
+ {
+  "name": "V2 SI analysis (noiseless)",
+  "ok": true,
+  "detail": "group 400.10350 vs 400.10840 \u00b5m; \u03c60 err +1.9e-04 rad"
+ },
+ {
+  "name": "V3 plate group delay and dispersion",
+  "ok": true,
+  "detail": "rel err \u03c61 -1.2e-05, \u03c62 -1.9e-03 (N-SF1, 184.3 \u00b5m)"
+ },
+ {
+  "name": "V4 fringe contrast falls with OPD",
+  "ok": true,
+  "detail": "peak/noise at 0.2, 2, 6 mm OPD: [16657, 1299, 151]"
+ },
+ {
+  "name": "V5 Nyquist OPD",
+  "ok": true,
+  "detail": "6.02 mm"
+ },
+ {
+  "name": "V6 \u00b1OPD ambiguity",
+  "ok": true,
+  "detail": "300.077/300.077 \u00b5m, \u03c60 +1.5059/+1.5059"
+ },
+ {
+  "name": "V7 formal seeds fringes reachable",
+  "ok": true,
+  "detail": "50 seeds"
+ },
+ {
+  "name": "V8 melt within ISO 12123 step 3/3; catalog-index d error inside the 2\u03c3 floor",
+  "ok": true,
+  "detail": "max |\u0394n_d| 4.96e-04, max |\u0394\u03bd/\u03bd| 0.51% (includes the \u0394n_d part), max err/(2\u03c3) 0.98"
+ },
+ {
+  "name": "V9 region re-seat piston statistics",
+  "ok": true,
+  "detail": "sample \u03c3 0.632 nm vs \u03c3_p 0.603 nm (n=400)"
+ }
+]

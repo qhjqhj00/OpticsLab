@@ -1,0 +1,107 @@
+{
+ "untuned": 12.746391626509043,
+ "untuned_stress": 9.86440571914621,
+ "tuned": 3.895615414294298,
+ "tuned_dG": 12.0,
+ "tuned_stress": 6.1950713249959035,
+ "tuned_stress_dG": 13.0,
+ "scan": [
+  [
+   -6.0,
+   NaN,
+   NaN
+  ],
+  [
+   -4.0,
+   NaN,
+   NaN
+  ],
+  [
+   -2.0,
+   NaN,
+   NaN
+  ],
+  [
+   0.0,
+   12.746391626509043,
+   9.86440571914621
+  ],
+  [
+   2.0,
+   9.72011922258389,
+   NaN
+  ],
+  [
+   4.0,
+   NaN,
+   NaN
+  ],
+  [
+   6.0,
+   NaN,
+   NaN
+  ],
+  [
+   8.0,
+   40.62109395863323,
+   NaN
+  ],
+  [
+   10.0,
+   NaN,
+   NaN
+  ],
+  [
+   11.0,
+   NaN,
+   NaN
+  ],
+  [
+   11.5,
+   17.49888973728351,
+   NaN
+  ],
+  [
+   12.0,
+   3.895615414294298,
+   NaN
+  ],
+  [
+   12.5,
+   4.749846280764662,
+   17.867655059889028
+  ],
+  [
+   13.0,
+   5.755423284860929,
+   6.1950713249959035
+  ],
+  [
+   13.5,
+   6.500181020972377,
+   7.095883424779458
+  ],
+  [
+   14.0,
+   7.230292131524038,
+   8.556545006130667
+  ]
+ ],
+ "scan_errors": [],
+ "invalid": [
+  "SFG width 0.17 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "SFG width 0.18 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "SFG width 0.23 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "SFG width 0.25 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "a chirped arm is 36 ps long (> 35 ps: outside the validated regime)",
+  "a chirped arm is 38 ps long (> 35 ps: outside the validated regime)",
+  "a chirped arm is 54 ps long (> 35 ps: outside the validated regime)",
+  "drift: SFG width 0.17 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.19 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.20 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.33 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)"
+ ],
+ "naive": 82.8685320374534,
+ "naive_stress": 82.86853203738913,
+ "sec": 921
+}

@@ -1,0 +1,138 @@
+{
+ "seed": 2,
+ "port": "uncompressed",
+ "optics": [
+  {
+   "id": "BS",
+   "item": "beamsplitter_50_50",
+   "x": -1000,
+   "y": -300.0,
+   "normal_deg": 135.002,
+   "settings": {}
+  },
+  {
+   "id": "MB",
+   "item": "mirror_1in",
+   "x": -1000,
+   "y": 450.0,
+   "normal_deg": -44.948,
+   "settings": {}
+  },
+  {
+   "id": "AG1",
+   "item": "grating_1600lpmm_100x50",
+   "x": 850.0,
+   "y": -300.0,
+   "normal_deg": -112.684,
+   "settings": {}
+  },
+  {
+   "id": "AG2",
+   "item": "grating_1600lpmm_100x50",
+   "x": 365.9,
+   "y": -485.0,
+   "normal_deg": 67.285,
+   "settings": {}
+  },
+  {
+   "id": "ARF",
+   "item": "roof_mirror",
+   "x": 765.9,
+   "y": -484.8,
+   "normal_deg": -179.966,
+   "settings": {}
+  },
+  {
+   "id": "BG1",
+   "item": "grating_1600lpmm_100x50",
+   "x": 850.0,
+   "y": 446.3,
+   "normal_deg": 247.239,
+   "settings": {}
+  },
+  {
+   "id": "BG2",
+   "item": "grating_1600lpmm_100x50",
+   "x": 265.1,
+   "y": 225.8,
+   "normal_deg": 67.152,
+   "settings": {}
+  },
+  {
+   "id": "BRF",
+   "item": "roof_mirror",
+   "x": 665.1,
+   "y": 227.7,
+   "normal_deg": -179.729,
+   "settings": {}
+  },
+  {
+   "id": "PA",
+   "item": "pickoff_D_halfin",
+   "x": 600.0,
+   "y": -300.0,
+   "normal_deg": -44.998,
+   "settings": {}
+  },
+  {
+   "id": "U1",
+   "item": "mirror_1in",
+   "x": 599.0,
+   "y": -727.7,
+   "normal_deg": 44.911,
+   "settings": {}
+  },
+  {
+   "id": "U2",
+   "item": "mirror_1in",
+   "x": 679.0,
+   "y": -727.5,
+   "normal_deg": 134.938,
+   "settings": {}
+  },
+  {
+   "id": "PB",
+   "item": "pickoff_D_halfin",
+   "x": 560.0,
+   "y": 446.7,
+   "normal_deg": -40.145,
+   "settings": {}
+  },
+  {
+   "id": "MA1",
+   "item": "mirror_1in",
+   "x": 680.0,
+   "y": 60.0,
+   "normal_deg": -135.297,
+   "settings": {}
+  },
+  {
+   "id": "MB1",
+   "item": "mirror_1in",
+   "x": 620.8,
+   "y": 100.1,
+   "normal_deg": 140.434,
+   "settings": {}
+  },
+  {
+   "id": "X",
+   "item": "BBO_typeI_1.0mm_cut23.4",
+   "x": -899.9,
+   "y": 72.0,
+   "normal_deg": 1.07,
+   "settings": {}
+  }
+ ],
+ "geometry": {
+  "X": [
+   -900.0,
+   75.0
+  ],
+  "g1": 850.0,
+  "roof_dist": 400.0,
+  "yB": 450.0,
+  "pa_x": 600.0,
+  "pb_x": 560.0,
+  "fold_y": -727.8153258474249
+ }
+}

@@ -1,0 +1,76 @@
+name: Build OpticsLab Binary Releases
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+jobs:
+  build-binary:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+            asset_name: opticslab-env-linux-x64
+          - os: ubuntu-24.04-arm
+            asset_name: opticslab-env-linux-arm64
+          - os: macos-15
+            asset_name: opticslab-env-macos-arm64
+
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install build & runtime dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy>=1.24 scipy>=1.10 nuitka ordered-set zstandard patchelf
+
+      - name: Build single-file binary with Nuitka
+        env:
+          PYTHON_BIN: python
+          OUT_NAME: ${{ matrix.asset_name }}
+        run: |
+          chmod +x scripts/build_binary.sh
+          ./scripts/build_binary.sh
+
+      - name: Run zero-token binary doctor check
+        run: |
+          ./dist/${{ matrix.asset_name }} doctor
+
+      - name: Generate SHA256 checksum
+        run: |
+          cd dist
+          sha256sum ${{ matrix.asset_name }} > ${{ matrix.asset_name }}.sha256
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.asset_name }}
+          path: |
+            dist/${{ matrix.asset_name }}
+            dist/${{ matrix.asset_name }}.sha256
+
+  publish-release:
+    needs: build-binary
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: release-assets
+          merge-multiple: true
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: release-assets/*
+          generate_release_notes: true

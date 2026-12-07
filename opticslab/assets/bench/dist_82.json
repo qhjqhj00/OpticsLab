@@ -1,0 +1,104 @@
+{
+ "untuned": 1.253893193797315,
+ "untuned_stress": 1.2788684359305382,
+ "tuned": 1.1788560070514602,
+ "tuned_dG": -3.5,
+ "tuned_stress": 1.1819281099609118,
+ "tuned_stress_dG": -3.5,
+ "scan": [
+  [
+   -6.0,
+   2.2938943490820143,
+   NaN
+  ],
+  [
+   -5.0,
+   NaN,
+   NaN
+  ],
+  [
+   -4.5,
+   NaN,
+   NaN
+  ],
+  [
+   -4.0,
+   1.2504379877342824,
+   NaN
+  ],
+  [
+   -3.5,
+   1.1788560070514602,
+   1.1819281099609118
+  ],
+  [
+   -3.0,
+   1.1899578713394778,
+   1.2019983025820693
+  ],
+  [
+   -2.5,
+   NaN,
+   1.1990157825336307
+  ],
+  [
+   -2.0,
+   NaN,
+   NaN
+  ],
+  [
+   0.0,
+   1.253893193797315,
+   1.2788684359305382
+  ],
+  [
+   2.0,
+   2.376407514865908,
+   2.7804969003482256
+  ],
+  [
+   4.0,
+   8.27564766850143,
+   7.478528334417206
+  ],
+  [
+   6.0,
+   12.033365765316072,
+   11.509386166493641
+  ],
+  [
+   8.0,
+   17.586046492420184,
+   31.211835339584166
+  ],
+  [
+   10.0,
+   72.93597013459778,
+   53.71720137231144
+  ],
+  [
+   12.0,
+   90.21938836417878,
+   69.31942812362831
+  ],
+  [
+   14.0,
+   80.80206502203752,
+   72.36603510799493
+  ]
+ ],
+ "scan_errors": [],
+ "invalid": [
+  "a chirped arm is 36 ps long (> 35 ps: outside the validated regime)",
+  "a chirped arm is 45 ps long (> 35 ps: outside the validated regime)",
+  "drift: a chirped arm is 36 ps long (> 35 ps: outside the validated regime)",
+  "drift: a chirped arm is 38 ps long (> 35 ps: outside the validated regime)",
+  "drift: a chirped arm is 41 ps long (> 35 ps: outside the validated regime)",
+  "drift: a chirped arm is 43 ps long (> 35 ps: outside the validated regime)",
+  "drift_small: a chirped arm is 36 ps long (> 35 ps: outside the validated regime)",
+  "drift_small: a chirped arm is 41 ps long (> 35 ps: outside the validated regime)"
+ ],
+ "naive": 83.62219156480933,
+ "naive_stress": 83.62219156619419,
+ "sec": 1199
+}

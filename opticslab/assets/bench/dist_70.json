@@ -1,0 +1,108 @@
+{
+ "untuned": 1.89917726215693,
+ "untuned_stress": 1.9201329588225537,
+ "tuned": 1.1807858981289125,
+ "tuned_dG": 3.0,
+ "tuned_stress": 1.1530312141330796,
+ "tuned_stress_dG": 3.0,
+ "scan": [
+  [
+   -6.0,
+   NaN,
+   NaN
+  ],
+  [
+   -4.0,
+   NaN,
+   NaN
+  ],
+  [
+   -2.0,
+   3.7650648441813246,
+   3.8050666210413815
+  ],
+  [
+   0.0,
+   1.89917726215693,
+   1.9201329588225537
+  ],
+  [
+   2.0,
+   1.192458297329722,
+   1.2159909623090546
+  ],
+  [
+   2.5,
+   1.1853363858620771,
+   1.193516900024406
+  ],
+  [
+   3.0,
+   1.1807858981289125,
+   1.1530312141330796
+  ],
+  [
+   3.5,
+   1.1814752829826223,
+   NaN
+  ],
+  [
+   4.0,
+   1.1895588349119255,
+   NaN
+  ],
+  [
+   4.5,
+   1.2045269890065053,
+   NaN
+  ],
+  [
+   5.0,
+   1.1915995917030766,
+   NaN
+  ],
+  [
+   6.0,
+   NaN,
+   NaN
+  ],
+  [
+   8.0,
+   NaN,
+   NaN
+  ],
+  [
+   10.0,
+   201.62374193389041,
+   68.34973158859914
+  ],
+  [
+   12.0,
+   69.23872943260237,
+   143.84411708326297
+  ],
+  [
+   14.0,
+   73.47295888003646,
+   78.04259424715565
+  ]
+ ],
+ "scan_errors": [],
+ "invalid": [
+  "a chirped arm is 36 ps long (> 35 ps: outside the validated regime)",
+  "a chirped arm is 38 ps long (> 35 ps: outside the validated regime)",
+  "a chirped arm is 48 ps long (> 35 ps: outside the validated regime)",
+  "drift: a chirped arm is 196 ps long (> 35 ps: outside the validated regime)",
+  "drift: a chirped arm is 219 ps long (> 35 ps: outside the validated regime)",
+  "drift: a chirped arm is 233 ps long (> 35 ps: outside the validated regime)",
+  "drift: a chirped arm is 272 ps long (> 35 ps: outside the validated regime)",
+  "drift: a chirped arm is 462 ps long (> 35 ps: outside the validated regime)",
+  "drift: a chirped arm is 47 ps long (> 35 ps: outside the validated regime)",
+  "drift: a chirped arm is 59 ps long (> 35 ps: outside the validated regime)",
+  "drift: a chirped arm is 91 ps long (> 35 ps: outside the validated regime)",
+  "drift_small: a chirped arm is 66 ps long (> 35 ps: outside the validated regime)"
+ ],
+ "naive": 81.41848690128245,
+ "naive_stress": 81.41848690104841,
+ "sec": 1085
+}

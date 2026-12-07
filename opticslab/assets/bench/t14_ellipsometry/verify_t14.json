@@ -1,0 +1,38 @@
+{
+  "passed": 6,
+  "total": 6,
+  "all_ok": true,
+  "checks": [
+    {
+      "name": "malitson_silica_632_8nm",
+      "ok": true,
+      "n": 1.457018
+    },
+    {
+      "name": "zero_thickness_brewster",
+      "ok": true,
+      "theta_B": 55.5369,
+      "psi_deg": 1.1311987826780238e-15
+    },
+    {
+      "name": "thick_absorbing_bulk_limit",
+      "ok": true,
+      "err": 2.911908274409627e-13
+    },
+    {
+      "name": "passive_reflectance_bound",
+      "ok": true,
+      "max_R": 0.822913
+    },
+    {
+      "name": "rae_jones_fourier_exact",
+      "ok": true,
+      "err": 0.0
+    },
+    {
+      "name": "straight_through_calibration_identities",
+      "ok": true,
+      "err": 5.551115123125783e-17
+    }
+  ]
+}

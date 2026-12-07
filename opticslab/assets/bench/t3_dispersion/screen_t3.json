@@ -1,0 +1,2802 @@
+[
+ {
+  "seed": 201,
+  "stack": "N-SF1(41mm)+N-SF10(47mm)",
+  "gdd": 14795.36,
+  "tod": 8831.41,
+  "rel_e68_g": 0.002,
+  "rel_e68_t": 0.1038,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.85,
+   0.65
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 202,
+  "stack": "SF11(50mm)+N-BK7(26mm)",
+  "gdd": 11815.13,
+  "tod": 5951.33,
+  "rel_e68_g": 0.0028,
+  "rel_e68_t": 0.1751,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.45
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": false,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 203,
+  "stack": "FS(38mm)+sapphire_o(41mm)",
+  "gdd": 4938.13,
+  "tod": 920.01,
+  "rel_e68_g": 0.0062,
+  "rel_e68_t": 0.9289,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.65
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 204,
+  "stack": "N-BK7(33mm)+SF11(49mm)",
+  "gdd": 11483.07,
+  "tod": 6725.02,
+  "rel_e68_g": 0.0042,
+  "rel_e68_t": 0.1133,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 205,
+  "stack": "FS(28mm)+N-BK7(32mm)",
+  "gdd": 3817.49,
+  "tod": 4165.8,
+  "rel_e68_g": 0.0112,
+  "rel_e68_t": 0.1969,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 206,
+  "stack": "FS(51mm)+N-SF10(39mm)",
+  "gdd": 9022.58,
+  "tod": 7110.33,
+  "rel_e68_g": 0.0043,
+  "rel_e68_t": 0.1262,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 207,
+  "stack": "N-BK7(34mm)+SF11(40mm)",
+  "gdd": 10473.02,
+  "tod": 5963.12,
+  "rel_e68_g": 0.0042,
+  "rel_e68_t": 0.1067,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.8
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 208,
+  "stack": "N-SF1(53mm)+sapphire_o(28mm)",
+  "gdd": 8488.24,
+  "tod": 6962.53,
+  "rel_e68_g": 0.0041,
+  "rel_e68_t": 0.1622,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.8,
+   0.55
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 209,
+  "stack": "N-SF10(46mm)+N-SF1(23mm)",
+  "gdd": 10238.88,
+  "tod": 9076.5,
+  "rel_e68_g": 0.0042,
+  "rel_e68_t": 0.0775,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 210,
+  "stack": "N-SF10(39mm)+N-BK7(44mm)",
+  "gdd": 8429.12,
+  "tod": 4225.08,
+  "rel_e68_g": 0.004,
+  "rel_e68_t": 0.2121,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.75,
+   0.65
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 211,
+  "stack": "N-BK7(42mm)+sapphire_o(23mm)",
+  "gdd": 3618.11,
+  "tod": 3390.98,
+  "rel_e68_g": 0.0128,
+  "rel_e68_t": 0.1553,
+  "expert_pass_rate": 0.8,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.85
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 212,
+  "stack": "N-SF10(44mm)+FS(27mm)",
+  "gdd": 8617.65,
+  "tod": 7172.69,
+  "rel_e68_g": 0.0049,
+  "rel_e68_t": 0.1504,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.55,
+   0.6
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 213,
+  "stack": "sapphire_o(28mm)+N-BK7(28mm)",
+  "gdd": 1497.39,
+  "tod": 4950.99,
+  "rel_e68_g": 0.0258,
+  "rel_e68_t": 0.1363,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.9
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 214,
+  "stack": "N-SF1(26mm)+N-SF10(34mm)",
+  "gdd": 9638.71,
+  "tod": 7663.15,
+  "rel_e68_g": 0.0044,
+  "rel_e68_t": 0.1293,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.65
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 215,
+  "stack": "N-BK7(42mm)+FS(46mm)",
+  "gdd": 3064.8,
+  "tod": 1565.84,
+  "rel_e68_g": 0.0177,
+  "rel_e68_t": 0.6061,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.65
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 216,
+  "stack": "sapphire_o(39mm)+N-SF1(21mm)",
+  "gdd": 4170.76,
+  "tod": 2798.37,
+  "rel_e68_g": 0.0116,
+  "rel_e68_t": 0.2574,
+  "expert_pass_rate": 0.8,
+  "api_hours": 9.75,
+  "cov1": [
+   0.5,
+   0.7
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 217,
+  "stack": "sapphire_o(46mm)+SF11(47mm)",
+  "gdd": 10057.44,
+  "tod": 10513.59,
+  "rel_e68_g": 0.0042,
+  "rel_e68_t": 0.0981,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 218,
+  "stack": "N-BK7(29mm)+sapphire_o(42mm)",
+  "gdd": 3482.58,
+  "tod": 4700.26,
+  "rel_e68_g": 0.0084,
+  "rel_e68_t": 0.1456,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.95,
+   0.85
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": false,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 219,
+  "stack": "N-SF1(30mm)+FS(42mm)",
+  "gdd": 5241.14,
+  "tod": 3991.94,
+  "rel_e68_g": 0.0083,
+  "rel_e68_t": 0.2285,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 220,
+  "stack": "N-SF1(54mm)+N-BK7(45mm)",
+  "gdd": 9056.96,
+  "tod": 5602.74,
+  "rel_e68_g": 0.0043,
+  "rel_e68_t": 0.2065,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.75,
+   0.5
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 221,
+  "stack": "SF11(31mm)+sapphire_o(23mm)",
+  "gdd": 7596.79,
+  "tod": 3610.4,
+  "rel_e68_g": 0.0035,
+  "rel_e68_t": 0.184,
+  "expert_pass_rate": 0.8,
+  "api_hours": 9.75,
+  "cov1": [
+   0.85,
+   0.8
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 222,
+  "stack": "FS(41mm)+N-BK7(37mm)",
+  "gdd": 3054.43,
+  "tod": 1641.59,
+  "rel_e68_g": 0.0109,
+  "rel_e68_t": 0.5026,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.7
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 223,
+  "stack": "N-SF1(44mm)+N-BK7(30mm)",
+  "gdd": 8756.66,
+  "tod": 2372.28,
+  "rel_e68_g": 0.0046,
+  "rel_e68_t": 0.3351,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.65
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 224,
+  "stack": "FS(53mm)+N-SF10(30mm)",
+  "gdd": 5728.68,
+  "tod": 3011.52,
+  "rel_e68_g": 0.0062,
+  "rel_e68_t": 0.3335,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.8,
+   0.7
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 225,
+  "stack": "sapphire_o(47mm)+FS(31mm)",
+  "gdd": 5100.35,
+  "tod": 3181.18,
+  "rel_e68_g": 0.0079,
+  "rel_e68_t": 0.274,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.65
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 226,
+  "stack": "FS(26mm)+N-SF10(44mm)",
+  "gdd": 8257.55,
+  "tod": 4692.4,
+  "rel_e68_g": 0.0029,
+  "rel_e68_t": 0.1723,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.85,
+   0.6
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 227,
+  "stack": "SF11(54mm)+FS(24mm)",
+  "gdd": 10042.87,
+  "tod": 6635.17,
+  "rel_e68_g": 0.0047,
+  "rel_e68_t": 0.1014,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.8
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 228,
+  "stack": "SF11(54mm)+N-BK7(23mm)",
+  "gdd": 12579.88,
+  "tod": 7888.29,
+  "rel_e68_g": 0.0039,
+  "rel_e68_t": 0.0788,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.75
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 229,
+  "stack": "SF11(35mm)+N-SF1(32mm)",
+  "gdd": 12235.81,
+  "tod": 7334.99,
+  "rel_e68_g": 0.0049,
+  "rel_e68_t": 0.0929,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.45,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": false,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 230,
+  "stack": "sapphire_o(52mm)+SF11(30mm)",
+  "gdd": 9831.42,
+  "tod": 4870.64,
+  "rel_e68_g": 0.0036,
+  "rel_e68_t": 0.1867,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.65
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 231,
+  "stack": "N-SF1(29mm)+SF11(48mm)",
+  "gdd": 12320.83,
+  "tod": 8239.03,
+  "rel_e68_g": 0.0033,
+  "rel_e68_t": 0.1145,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.65
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 232,
+  "stack": "sapphire_o(36mm)+N-BK7(36mm)",
+  "gdd": 2783.61,
+  "tod": 1280.89,
+  "rel_e68_g": 0.0092,
+  "rel_e68_t": 0.6876,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.75
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 233,
+  "stack": "N-SF1(36mm)+FS(26mm)",
+  "gdd": 6307.91,
+  "tod": 6525.78,
+  "rel_e68_g": 0.0062,
+  "rel_e68_t": 0.0746,
+  "expert_pass_rate": 0.8,
+  "api_hours": 9.75,
+  "cov1": [
+   0.55,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 234,
+  "stack": "N-BK7(30mm)+N-SF1(34mm)",
+  "gdd": 6779.7,
+  "tod": 7217.56,
+  "rel_e68_g": 0.007,
+  "rel_e68_t": 0.1413,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.5,
+   0.6
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 235,
+  "stack": "N-BK7(36mm)+SF11(39mm)",
+  "gdd": 9647.73,
+  "tod": 7131.42,
+  "rel_e68_g": 0.0035,
+  "rel_e68_t": 0.1145,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.85,
+   0.85
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 236,
+  "stack": "sapphire_o(43mm)+N-SF10(26mm)",
+  "gdd": 7525.1,
+  "tod": 3050.46,
+  "rel_e68_g": 0.0046,
+  "rel_e68_t": 0.2245,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.8
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 237,
+  "stack": "N-SF10(32mm)+FS(29mm)",
+  "gdd": 6272.34,
+  "tod": 6987.74,
+  "rel_e68_g": 0.0059,
+  "rel_e68_t": 0.1333,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.75,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 238,
+  "stack": "sapphire_o(35mm)+N-SF10(41mm)",
+  "gdd": 8275.08,
+  "tod": 5137.37,
+  "rel_e68_g": 0.0038,
+  "rel_e68_t": 0.0846,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.75,
+   0.9
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 239,
+  "stack": "N-BK7(27mm)+SF11(48mm)",
+  "gdd": 10583.04,
+  "tod": 8858.44,
+  "rel_e68_g": 0.0045,
+  "rel_e68_t": 0.0668,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.9
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 240,
+  "stack": "FS(47mm)+SF11(46mm)",
+  "gdd": 9847.84,
+  "tod": 9477.99,
+  "rel_e68_g": 0.0031,
+  "rel_e68_t": 0.1047,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.75,
+   0.5
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 241,
+  "stack": "SF11(39mm)+N-SF10(33mm)",
+  "gdd": 11386.67,
+  "tod": 6749.18,
+  "rel_e68_g": 0.0044,
+  "rel_e68_t": 0.159,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.55,
+   0.5
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 242,
+  "stack": "sapphire_o(44mm)+N-BK7(41mm)",
+  "gdd": 5377.94,
+  "tod": 2522.78,
+  "rel_e68_g": 0.0085,
+  "rel_e68_t": 0.2518,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.5,
+   0.7
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 243,
+  "stack": "N-SF10(48mm)+N-BK7(42mm)",
+  "gdd": 10006.97,
+  "tod": 3511.09,
+  "rel_e68_g": 0.0052,
+  "rel_e68_t": 0.1914,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.4,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": false,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 244,
+  "stack": "FS(29mm)+N-BK7(40mm)",
+  "gdd": 3223.64,
+  "tod": 3621.77,
+  "rel_e68_g": 0.0134,
+  "rel_e68_t": 0.1975,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.75
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 245,
+  "stack": "SF11(33mm)+N-SF1(27mm)",
+  "gdd": 9266.96,
+  "tod": 4536.56,
+  "rel_e68_g": 0.0057,
+  "rel_e68_t": 0.1728,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.35,
+   0.75
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": false,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 246,
+  "stack": "N-BK7(54mm)+SF11(24mm)",
+  "gdd": 5910.19,
+  "tod": 7647.85,
+  "rel_e68_g": 0.0064,
+  "rel_e68_t": 0.0924,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.85
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 247,
+  "stack": "FS(48mm)+N-BK7(20mm)",
+  "gdd": 2269.0,
+  "tod": 1446.52,
+  "rel_e68_g": 0.0135,
+  "rel_e68_t": 0.575,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.8,
+   0.7
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 248,
+  "stack": "N-BK7(42mm)+N-SF1(33mm)",
+  "gdd": 6409.58,
+  "tod": 3034.6,
+  "rel_e68_g": 0.0074,
+  "rel_e68_t": 0.2092,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.5,
+   0.8
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 249,
+  "stack": "sapphire_o(35mm)+FS(25mm)",
+  "gdd": 3826.36,
+  "tod": 2518.26,
+  "rel_e68_g": 0.0105,
+  "rel_e68_t": 0.3254,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.6
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 250,
+  "stack": "SF11(41mm)+N-SF1(45mm)",
+  "gdd": 13055.16,
+  "tod": 8164.71,
+  "rel_e68_g": 0.0036,
+  "rel_e68_t": 0.0593,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.9
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 251,
+  "stack": "N-SF10(29mm)+N-BK7(34mm)",
+  "gdd": 5747.7,
+  "tod": 5548.83,
+  "rel_e68_g": 0.0086,
+  "rel_e68_t": 0.1377,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 252,
+  "stack": "N-SF10(32mm)+SF11(22mm)",
+  "gdd": 9064.79,
+  "tod": 3515.12,
+  "rel_e68_g": 0.0042,
+  "rel_e68_t": 0.2028,
+  "expert_pass_rate": 0.8,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 253,
+  "stack": "N-BK7(34mm)+N-SF1(26mm)",
+  "gdd": 5959.61,
+  "tod": 5664.13,
+  "rel_e68_g": 0.0065,
+  "rel_e68_t": 0.1379,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.75
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 254,
+  "stack": "SF11(48mm)+N-SF10(41mm)",
+  "gdd": 13949.02,
+  "tod": 8432.58,
+  "rel_e68_g": 0.0021,
+  "rel_e68_t": 0.0981,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.6
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 255,
+  "stack": "FS(53mm)+N-SF10(26mm)",
+  "gdd": 6354.3,
+  "tod": 4914.87,
+  "rel_e68_g": 0.0043,
+  "rel_e68_t": 0.2838,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.8,
+   0.5
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 256,
+  "stack": "N-BK7(54mm)+SF11(37mm)",
+  "gdd": 10576.23,
+  "tod": 6770.81,
+  "rel_e68_g": 0.0022,
+  "rel_e68_t": 0.1355,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.8,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 257,
+  "stack": "SF11(44mm)+sapphire_o(49mm)",
+  "gdd": 9761.99,
+  "tod": 7006.97,
+  "rel_e68_g": 0.0034,
+  "rel_e68_t": 0.103,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 258,
+  "stack": "sapphire_o(41mm)+FS(31mm)",
+  "gdd": 4912.86,
+  "tod": 2011.42,
+  "rel_e68_g": 0.0098,
+  "rel_e68_t": 0.3215,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.55,
+   0.7
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 259,
+  "stack": "N-BK7(45mm)+sapphire_o(36mm)",
+  "gdd": 2693.38,
+  "tod": 3373.29,
+  "rel_e68_g": 0.0122,
+  "rel_e68_t": 0.2796,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.75
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 260,
+  "stack": "FS(42mm)+N-SF1(22mm)",
+  "gdd": 4391.23,
+  "tod": 3201.18,
+  "rel_e68_g": 0.0116,
+  "rel_e68_t": 0.3481,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.65
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 261,
+  "stack": "N-BK7(46mm)+N-SF1(46mm)",
+  "gdd": 7847.24,
+  "tod": 8199.59,
+  "rel_e68_g": 0.0061,
+  "rel_e68_t": 0.1079,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.55,
+   0.75
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 262,
+  "stack": "sapphire_o(43mm)+FS(33mm)",
+  "gdd": 2336.53,
+  "tod": 2871.49,
+  "rel_e68_g": 0.0169,
+  "rel_e68_t": 0.2137,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.8
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 263,
+  "stack": "N-BK7(38mm)+FS(47mm)",
+  "gdd": 2964.43,
+  "tod": 337.04,
+  "rel_e68_g": 0.0156,
+  "rel_e68_t": 3.4771,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.4
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": false,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 264,
+  "stack": "FS(52mm)+N-SF10(47mm)",
+  "gdd": 10249.3,
+  "tod": 3538.49,
+  "rel_e68_g": 0.0054,
+  "rel_e68_t": 0.1175,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.8
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 265,
+  "stack": "N-SF1(38mm)+N-BK7(28mm)",
+  "gdd": 6006.97,
+  "tod": 6283.82,
+  "rel_e68_g": 0.0064,
+  "rel_e68_t": 0.1656,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.65
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 266,
+  "stack": "SF11(50mm)+N-SF1(33mm)",
+  "gdd": 14186.12,
+  "tod": 9670.43,
+  "rel_e68_g": 0.0031,
+  "rel_e68_t": 0.0767,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.55,
+   0.75
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 267,
+  "stack": "FS(53mm)+N-SF1(29mm)",
+  "gdd": 5105.56,
+  "tod": 1834.43,
+  "rel_e68_g": 0.0055,
+  "rel_e68_t": 0.7247,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.75,
+   0.55
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 268,
+  "stack": "sapphire_o(30mm)+N-SF1(27mm)",
+  "gdd": 5324.74,
+  "tod": 3987.49,
+  "rel_e68_g": 0.0053,
+  "rel_e68_t": 0.2594,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.75,
+   0.65
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 269,
+  "stack": "sapphire_o(42mm)+N-SF10(44mm)",
+  "gdd": 9158.92,
+  "tod": 8912.79,
+  "rel_e68_g": 0.0036,
+  "rel_e68_t": 0.0918,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.8,
+   0.75
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 270,
+  "stack": "N-SF1(34mm)+N-BK7(23mm)",
+  "gdd": 4977.73,
+  "tod": 1658.42,
+  "rel_e68_g": 0.0103,
+  "rel_e68_t": 0.5618,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.6
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 271,
+  "stack": "N-BK7(33mm)+N-SF10(22mm)",
+  "gdd": 5025.71,
+  "tod": 4390.41,
+  "rel_e68_g": 0.0078,
+  "rel_e68_t": 0.2262,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.6
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 272,
+  "stack": "sapphire_o(55mm)+FS(41mm)",
+  "gdd": 5161.8,
+  "tod": 3664.82,
+  "rel_e68_g": 0.0088,
+  "rel_e68_t": 0.1998,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.55,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 273,
+  "stack": "N-SF1(38mm)+N-BK7(47mm)",
+  "gdd": 8761.08,
+  "tod": 7834.22,
+  "rel_e68_g": 0.0053,
+  "rel_e68_t": 0.0677,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.85
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 274,
+  "stack": "N-SF1(46mm)+N-SF10(22mm)",
+  "gdd": 11446.23,
+  "tod": 7138.66,
+  "rel_e68_g": 0.0048,
+  "rel_e68_t": 0.126,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 275,
+  "stack": "N-SF1(33mm)+FS(24mm)",
+  "gdd": 5254.32,
+  "tod": 2901.54,
+  "rel_e68_g": 0.0075,
+  "rel_e68_t": 0.29,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.75
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 276,
+  "stack": "sapphire_o(54mm)+N-BK7(37mm)",
+  "gdd": 5973.31,
+  "tod": 2852.36,
+  "rel_e68_g": 0.0091,
+  "rel_e68_t": 0.3753,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.55
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 277,
+  "stack": "FS(30mm)+N-SF10(35mm)",
+  "gdd": 5991.5,
+  "tod": 4902.82,
+  "rel_e68_g": 0.0064,
+  "rel_e68_t": 0.1492,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.85
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 278,
+  "stack": "SF11(54mm)+sapphire_o(47mm)",
+  "gdd": 13712.99,
+  "tod": 7312.5,
+  "rel_e68_g": 0.0037,
+  "rel_e68_t": 0.1394,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.55,
+   0.75
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 279,
+  "stack": "FS(25mm)+N-BK7(29mm)",
+  "gdd": 757.46,
+  "tod": 2137.04,
+  "rel_e68_g": 0.0413,
+  "rel_e68_t": 0.3108,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.75,
+   0.7
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 280,
+  "stack": "N-BK7(32mm)+SF11(42mm)",
+  "gdd": 7940.32,
+  "tod": 5200.08,
+  "rel_e68_g": 0.0067,
+  "rel_e68_t": 0.1661,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.5,
+   0.5
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 281,
+  "stack": "N-SF1(27mm)+N-SF10(25mm)",
+  "gdd": 7436.72,
+  "tod": 2727.69,
+  "rel_e68_g": 0.0033,
+  "rel_e68_t": 0.2607,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.75,
+   0.75
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 282,
+  "stack": "N-SF1(40mm)+FS(44mm)",
+  "gdd": 6409.13,
+  "tod": 6990.66,
+  "rel_e68_g": 0.0042,
+  "rel_e68_t": 0.1229,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.85,
+   0.65
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 283,
+  "stack": "N-BK7(36mm)+SF11(45mm)",
+  "gdd": 10110.63,
+  "tod": 8292.11,
+  "rel_e68_g": 0.0022,
+  "rel_e68_t": 0.1074,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.85,
+   0.8
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 284,
+  "stack": "N-SF10(41mm)+N-SF1(48mm)",
+  "gdd": 13074.02,
+  "tod": 10811.07,
+  "rel_e68_g": 0.0043,
+  "rel_e68_t": 0.0726,
+  "expert_pass_rate": 0.8,
+  "api_hours": 9.75,
+  "cov1": [
+   0.5,
+   0.8
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 285,
+  "stack": "N-BK7(49mm)+sapphire_o(38mm)",
+  "gdd": 5040.09,
+  "tod": 3446.21,
+  "rel_e68_g": 0.0062,
+  "rel_e68_t": 0.2222,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.9,
+   0.8
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 286,
+  "stack": "sapphire_o(33mm)+N-SF1(43mm)",
+  "gdd": 7162.83,
+  "tod": 6175.49,
+  "rel_e68_g": 0.0055,
+  "rel_e68_t": 0.1505,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.6
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 287,
+  "stack": "sapphire_o(43mm)+SF11(20mm)",
+  "gdd": 5520.17,
+  "tod": 5370.8,
+  "rel_e68_g": 0.0057,
+  "rel_e68_t": 0.1931,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.75,
+   0.6
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 288,
+  "stack": "FS(34mm)+N-SF10(39mm)",
+  "gdd": 6078.89,
+  "tod": 5287.31,
+  "rel_e68_g": 0.0064,
+  "rel_e68_t": 0.1835,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.65
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 289,
+  "stack": "N-SF10(27mm)+SF11(24mm)",
+  "gdd": 9716.99,
+  "tod": 3250.8,
+  "rel_e68_g": 0.004,
+  "rel_e68_t": 0.2723,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.65
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 290,
+  "stack": "sapphire_o(31mm)+N-SF10(46mm)",
+  "gdd": 9399.23,
+  "tod": 8340.57,
+  "rel_e68_g": 0.0036,
+  "rel_e68_t": 0.1195,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.75,
+   0.65
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 291,
+  "stack": "N-BK7(27mm)+FS(38mm)",
+  "gdd": 3340.07,
+  "tod": 357.89,
+  "rel_e68_g": 0.012,
+  "rel_e68_t": 2.3769,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.65
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 292,
+  "stack": "N-BK7(43mm)+SF11(25mm)",
+  "gdd": 5557.01,
+  "tod": 4901.08,
+  "rel_e68_g": 0.0083,
+  "rel_e68_t": 0.1919,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.65
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 293,
+  "stack": "N-BK7(37mm)+sapphire_o(40mm)",
+  "gdd": 4029.92,
+  "tod": 5488.49,
+  "rel_e68_g": 0.0113,
+  "rel_e68_t": 0.1121,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.55,
+   0.85
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 294,
+  "stack": "N-SF1(35mm)+N-SF10(44mm)",
+  "gdd": 11054.2,
+  "tod": 10871.39,
+  "rel_e68_g": 0.0039,
+  "rel_e68_t": 0.1129,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.55,
+   0.45
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": false,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 295,
+  "stack": "sapphire_o(49mm)+N-BK7(27mm)",
+  "gdd": 4290.16,
+  "tod": -60.67,
+  "rel_e68_g": 0.0101,
+  "rel_e68_t": 17.4882,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.8,
+   0.8
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 296,
+  "stack": "SF11(43mm)+N-SF1(28mm)",
+  "gdd": 12236.6,
+  "tod": 5941.92,
+  "rel_e68_g": 0.0037,
+  "rel_e68_t": 0.1274,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.55,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 297,
+  "stack": "N-SF10(40mm)+FS(47mm)",
+  "gdd": 8920.37,
+  "tod": 3742.32,
+  "rel_e68_g": 0.0039,
+  "rel_e68_t": 0.2,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.85,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 298,
+  "stack": "N-SF10(34mm)+sapphire_o(39mm)",
+  "gdd": 6334.4,
+  "tod": 3348.19,
+  "rel_e68_g": 0.0049,
+  "rel_e68_t": 0.2886,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.85,
+   0.7
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 299,
+  "stack": "N-BK7(30mm)+N-SF10(50mm)",
+  "gdd": 7705.74,
+  "tod": 8907.15,
+  "rel_e68_g": 0.0051,
+  "rel_e68_t": 0.1003,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 300,
+  "stack": "N-SF1(46mm)+sapphire_o(35mm)",
+  "gdd": 9021.16,
+  "tod": 4743.56,
+  "rel_e68_g": 0.0035,
+  "rel_e68_t": 0.1651,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.8,
+   0.6
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 301,
+  "stack": "SF11(26mm)+N-SF1(20mm)",
+  "gdd": 8192.22,
+  "tod": 4022.03,
+  "rel_e68_g": 0.0033,
+  "rel_e68_t": 0.2945,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.85,
+   0.6
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 302,
+  "stack": "N-BK7(46mm)+SF11(46mm)",
+  "gdd": 12093.49,
+  "tod": 4815.28,
+  "rel_e68_g": 0.002,
+  "rel_e68_t": 0.1398,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.85,
+   0.8
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 303,
+  "stack": "N-SF1(50mm)+FS(26mm)",
+  "gdd": 7780.75,
+  "tod": 4644.27,
+  "rel_e68_g": 0.0051,
+  "rel_e68_t": 0.1873,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.6
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 304,
+  "stack": "N-SF1(25mm)+SF11(30mm)",
+  "gdd": 8005.62,
+  "tod": 4794.63,
+  "rel_e68_g": 0.0054,
+  "rel_e68_t": 0.1532,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.55,
+   0.75
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 305,
+  "stack": "sapphire_o(41mm)+N-SF10(23mm)",
+  "gdd": 6743.72,
+  "tod": 4849.0,
+  "rel_e68_g": 0.004,
+  "rel_e68_t": 0.1413,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.8,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 306,
+  "stack": "sapphire_o(26mm)+N-SF10(20mm)",
+  "gdd": 4873.47,
+  "tod": 1531.79,
+  "rel_e68_g": 0.0056,
+  "rel_e68_t": 0.6046,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.85,
+   0.7
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 307,
+  "stack": "N-SF10(50mm)+FS(27mm)",
+  "gdd": 7394.43,
+  "tod": 6450.92,
+  "rel_e68_g": 0.005,
+  "rel_e68_t": 0.1726,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.45
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": false,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 308,
+  "stack": "FS(48mm)+sapphire_o(43mm)",
+  "gdd": 4100.11,
+  "tod": 4801.29,
+  "rel_e68_g": 0.0103,
+  "rel_e68_t": 0.2477,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.55
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 309,
+  "stack": "N-SF10(34mm)+N-SF1(50mm)",
+  "gdd": 11822.0,
+  "tod": 7136.66,
+  "rel_e68_g": 0.0027,
+  "rel_e68_t": 0.0803,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.85
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 310,
+  "stack": "N-BK7(46mm)+N-SF1(33mm)",
+  "gdd": 5436.71,
+  "tod": 3219.05,
+  "rel_e68_g": 0.0053,
+  "rel_e68_t": 0.2934,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.8,
+   0.65
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 311,
+  "stack": "FS(27mm)+N-SF1(26mm)",
+  "gdd": 3523.83,
+  "tod": 3978.28,
+  "rel_e68_g": 0.0088,
+  "rel_e68_t": 0.2225,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.8,
+   0.65
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 312,
+  "stack": "N-BK7(43mm)+N-SF1(48mm)",
+  "gdd": 10593.05,
+  "tod": 3959.43,
+  "rel_e68_g": 0.0049,
+  "rel_e68_t": 0.1891,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.4,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": false,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 313,
+  "stack": "N-BK7(46mm)+SF11(21mm)",
+  "gdd": 6211.06,
+  "tod": 5649.57,
+  "rel_e68_g": 0.0055,
+  "rel_e68_t": 0.1768,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.65
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 314,
+  "stack": "N-BK7(34mm)+sapphire_o(47mm)",
+  "gdd": 4316.49,
+  "tod": 2188.44,
+  "rel_e68_g": 0.0072,
+  "rel_e68_t": 0.5967,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.85,
+   0.6
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 315,
+  "stack": "N-SF10(47mm)+N-SF1(32mm)",
+  "gdd": 11313.78,
+  "tod": 6295.48,
+  "rel_e68_g": 0.0057,
+  "rel_e68_t": 0.1279,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.5,
+   0.75
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 316,
+  "stack": "N-SF1(52mm)+N-BK7(29mm)",
+  "gdd": 9841.36,
+  "tod": 8381.92,
+  "rel_e68_g": 0.0058,
+  "rel_e68_t": 0.0995,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.75
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 317,
+  "stack": "N-BK7(34mm)+SF11(47mm)",
+  "gdd": 11038.76,
+  "tod": 7349.57,
+  "rel_e68_g": 0.0032,
+  "rel_e68_t": 0.1073,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.75,
+   0.75
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 318,
+  "stack": "SF11(40mm)+N-SF10(41mm)",
+  "gdd": 14459.6,
+  "tod": 9499.21,
+  "rel_e68_g": 0.0027,
+  "rel_e68_t": 0.0728,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.75
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 319,
+  "stack": "N-SF1(46mm)+SF11(43mm)",
+  "gdd": 14346.69,
+  "tod": 11174.95,
+  "rel_e68_g": 0.0039,
+  "rel_e68_t": 0.0584,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.8
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 320,
+  "stack": "N-BK7(49mm)+N-SF10(34mm)",
+  "gdd": 8351.41,
+  "tod": 4393.44,
+  "rel_e68_g": 0.0051,
+  "rel_e68_t": 0.1842,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.85
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 321,
+  "stack": "sapphire_o(31mm)+SF11(31mm)",
+  "gdd": 8980.65,
+  "tod": 7887.0,
+  "rel_e68_g": 0.0039,
+  "rel_e68_t": 0.0973,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.75,
+   0.7
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 322,
+  "stack": "N-BK7(40mm)+N-SF10(40mm)",
+  "gdd": 8842.95,
+  "tod": 6314.71,
+  "rel_e68_g": 0.0038,
+  "rel_e68_t": 0.1565,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.6
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 323,
+  "stack": "N-SF1(54mm)+N-SF10(23mm)",
+  "gdd": 11412.29,
+  "tod": 6217.52,
+  "rel_e68_g": 0.003,
+  "rel_e68_t": 0.124,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.65
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 324,
+  "stack": "sapphire_o(49mm)+N-SF10(49mm)",
+  "gdd": 12009.55,
+  "tod": 8703.63,
+  "rel_e68_g": 0.0035,
+  "rel_e68_t": 0.1258,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.35
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": false,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 325,
+  "stack": "FS(37mm)+SF11(31mm)",
+  "gdd": 7251.83,
+  "tod": 6373.96,
+  "rel_e68_g": 0.0065,
+  "rel_e68_t": 0.0857,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.55,
+   0.85
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 326,
+  "stack": "sapphire_o(42mm)+N-SF1(30mm)",
+  "gdd": 6353.64,
+  "tod": 5377.15,
+  "rel_e68_g": 0.0065,
+  "rel_e68_t": 0.1702,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.65
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 327,
+  "stack": "FS(45mm)+SF11(35mm)",
+  "gdd": 9539.67,
+  "tod": 7703.39,
+  "rel_e68_g": 0.004,
+  "rel_e68_t": 0.1198,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.8,
+   0.8
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 328,
+  "stack": "SF11(52mm)+N-SF10(36mm)",
+  "gdd": 15338.01,
+  "tod": 9277.2,
+  "rel_e68_g": 0.0024,
+  "rel_e68_t": 0.0909,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.6,
+   0.6
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 329,
+  "stack": "N-BK7(53mm)+N-SF1(28mm)",
+  "gdd": 5254.22,
+  "tod": 3624.63,
+  "rel_e68_g": 0.0072,
+  "rel_e68_t": 0.1625,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.85
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 330,
+  "stack": "SF11(30mm)+N-BK7(22mm)",
+  "gdd": 6258.78,
+  "tod": 1484.62,
+  "rel_e68_g": 0.0063,
+  "rel_e68_t": 0.4379,
+  "expert_pass_rate": 0.75,
+  "api_hours": 9.75,
+  "cov1": [
+   0.75,
+   0.75
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 331,
+  "stack": "sapphire_o(47mm)+SF11(23mm)",
+  "gdd": 7026.37,
+  "tod": 4607.05,
+  "rel_e68_g": 0.0044,
+  "rel_e68_t": 0.1206,
+  "expert_pass_rate": 0.9,
+  "api_hours": 9.75,
+  "cov1": [
+   0.85,
+   0.75
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 332,
+  "stack": "N-BK7(31mm)+FS(35mm)",
+  "gdd": 3371.44,
+  "tod": 3775.53,
+  "rel_e68_g": 0.0068,
+  "rel_e68_t": 0.2678,
+  "expert_pass_rate": 1.0,
+  "api_hours": 9.75,
+  "cov1": [
+   0.95,
+   0.55
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": false,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 333,
+  "stack": "N-SF10(42mm)+FS(45mm)",
+  "gdd": 6967.07,
+  "tod": 4555.83,
+  "rel_e68_g": 0.0052,
+  "rel_e68_t": 0.2665,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.6
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 334,
+  "stack": "SF11(55mm)+FS(22mm)",
+  "gdd": 12254.16,
+  "tod": 8213.29,
+  "rel_e68_g": 0.0033,
+  "rel_e68_t": 0.0717,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.7,
+   0.9
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 335,
+  "stack": "N-BK7(38mm)+FS(23mm)",
+  "gdd": 2071.56,
+  "tod": 1973.31,
+  "rel_e68_g": 0.014,
+  "rel_e68_t": 0.4229,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.8,
+   0.6
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 336,
+  "stack": "N-SF10(26mm)+sapphire_o(29mm)",
+  "gdd": 4912.43,
+  "tod": 1253.94,
+  "rel_e68_g": 0.0061,
+  "rel_e68_t": 0.7409,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.85,
+   0.65
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 337,
+  "stack": "SF11(52mm)+N-SF10(23mm)",
+  "gdd": 12177.61,
+  "tod": 6632.39,
+  "rel_e68_g": 0.0037,
+  "rel_e68_t": 0.1519,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.55,
+   0.5
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 338,
+  "stack": "FS(27mm)+sapphire_o(41mm)",
+  "gdd": 3851.05,
+  "tod": 1830.7,
+  "rel_e68_g": 0.0165,
+  "rel_e68_t": 0.4686,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.4,
+   0.55
+  ],
+  "S1": true,
+  "S2": false,
+  "S3": false,
+  "S4": true,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 339,
+  "stack": "N-SF1(41mm)+N-SF10(34mm)",
+  "gdd": 10729.85,
+  "tod": 6844.22,
+  "rel_e68_g": 0.0035,
+  "rel_e68_t": 0.0898,
+  "expert_pass_rate": 0.85,
+  "api_hours": 9.75,
+  "cov1": [
+   0.75,
+   0.85
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 340,
+  "stack": "N-SF10(26mm)+SF11(38mm)",
+  "gdd": 11113.83,
+  "tod": 9872.03,
+  "rel_e68_g": 0.0039,
+  "rel_e68_t": 0.0688,
+  "expert_pass_rate": 0.95,
+  "api_hours": 9.75,
+  "cov1": [
+   0.65,
+   0.85
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ }
+]

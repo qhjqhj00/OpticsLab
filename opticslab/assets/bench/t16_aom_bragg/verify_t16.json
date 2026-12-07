@@ -1,0 +1,35 @@
+{
+  "passed": 5,
+  "total": 5,
+  "all_ok": true,
+  "checks": [
+    {
+      "name": "klein_cook_bragg_regime",
+      "ok": true,
+      "Q": 9.574
+    },
+    {
+      "name": "bragg_peak_and_overdrive_rollover",
+      "ok": true,
+      "e_peak": 0.92,
+      "e_over": 1.379779000048909e-32
+    },
+    {
+      "name": "weak_drive_sinc2_limit",
+      "ok": true,
+      "ratio": 0.396083,
+      "sinc2_ref": 0.396091
+    },
+    {
+      "name": "energy_conservation",
+      "ok": true,
+      "max_err": 1.1102230246251565e-16
+    },
+    {
+      "name": "deflection_frequency_dispersion",
+      "ok": true,
+      "v_true": 4200.0,
+      "v_rec": 4199.9
+    }
+  ]
+}

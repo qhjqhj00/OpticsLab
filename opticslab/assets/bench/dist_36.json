@@ -1,0 +1,114 @@
+{
+ "untuned": 1.983767982943391,
+ "untuned_stress": 3.209281320521162,
+ "tuned": 1.1169286136816179,
+ "tuned_dG": -1.5,
+ "tuned_stress": 1.085846363797221,
+ "tuned_stress_dG": -4.0,
+ "scan": [
+  [
+   -6.0,
+   1.4402577433987365,
+   19.306424670434353
+  ],
+  [
+   -5.0,
+   1.3099425908403646,
+   1.1057592236575147
+  ],
+  [
+   -4.5,
+   1.3048985953755619,
+   1.101282998406532
+  ],
+  [
+   -4.0,
+   1.311846761987302,
+   1.085846363797221
+  ],
+  [
+   -3.5,
+   1.3287996348505355,
+   1.1146862045267578
+  ],
+  [
+   -3.0,
+   1.3602287882483022,
+   1.1595283682327135
+  ],
+  [
+   -2.5,
+   1.1294870169719313,
+   1.235604400391215
+  ],
+  [
+   -2.0,
+   1.153690626819298,
+   1.3375499760028713
+  ],
+  [
+   -1.5,
+   1.1169286136816179,
+   1.2663027912615992
+  ],
+  [
+   -1.0,
+   1.1895920917983556,
+   2.406951983774585
+  ],
+  [
+   0.0,
+   1.983767982943391,
+   3.209281320521162
+  ],
+  [
+   2.0,
+   3.5710472350983764,
+   NaN
+  ],
+  [
+   4.0,
+   NaN,
+   NaN
+  ],
+  [
+   6.0,
+   46.4283707318585,
+   NaN
+  ],
+  [
+   8.0,
+   NaN,
+   NaN
+  ],
+  [
+   10.0,
+   50.773625551368845,
+   NaN
+  ],
+  [
+   12.0,
+   NaN,
+   NaN
+  ],
+  [
+   14.0,
+   19.53541100114914,
+   15.575816877037141
+  ]
+ ],
+ "scan_errors": [],
+ "invalid": [
+  "SFG width 0.16 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "SFG width 0.20 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "SFG width 0.61 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.15 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.18 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.19 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.21 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.38 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)"
+ ],
+ "naive": 75.38220839011895,
+ "naive_stress": 75.38220838879836,
+ "sec": 1091
+}

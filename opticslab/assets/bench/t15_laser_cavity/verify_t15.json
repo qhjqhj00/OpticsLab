@@ -1,0 +1,37 @@
+{
+  "passed": 5,
+  "total": 5,
+  "all_ok": true,
+  "checks": [
+    {
+      "name": "findlay_clay_linearity",
+      "ok": true,
+      "err_K": 2.7755575615628914e-17,
+      "err_delta_i": 0.0
+    },
+    {
+      "name": "rigrod_threshold_and_slope",
+      "ok": true,
+      "p_at_th": 0.0,
+      "slope_err": 2.7755575615628914e-17
+    },
+    {
+      "name": "caird_small_loss_limit",
+      "ok": true,
+      "di_true": 0.004,
+      "di_caird": 0.004008,
+      "rel_err": 0.00204
+    },
+    {
+      "name": "optimal_oc_small_loss_limit",
+      "ok": true,
+      "T_ana": 0.01949,
+      "T_num": 0.01931
+    },
+    {
+      "name": "lossless_extraction_limit",
+      "ok": true,
+      "rel_err": 0.0
+    }
+  ]
+}

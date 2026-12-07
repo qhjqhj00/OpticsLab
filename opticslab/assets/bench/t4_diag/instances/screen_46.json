@@ -1,0 +1,83 @@
+[
+ {
+  "draw": 0,
+  "faults": [
+   {
+    "type": "delay",
+    "arm": "A",
+    "elements": [
+     "U1",
+     "U2"
+    ],
+    "mag": 6.991365081351794,
+    "dxy": [
+     0.0,
+     6.991365081351794
+    ]
+   }
+  ],
+  "faulted": {
+   "meets": false,
+   "width": NaN,
+   "widths": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "width_ok": false,
+   "energy_ok": true,
+   "arm_energy": [
+    0.5165268956074331,
+    0.48345697702486184
+   ],
+   "power_ratio": 3.839137355890582e-07,
+   "power_ok": false,
+   "normalized": 0.0,
+   "oor": [
+    "no measurable SFG signal (peak below 1e-3 of the expert layout's)"
+   ]
+  },
+  "repaired": {
+   "meets": true,
+   "width": 1.7545589611666703,
+   "widths": [
+    1.7485779689013725,
+    1.7642038955455064,
+    1.7508950190531323
+   ],
+   "width_ok": true,
+   "energy_ok": true,
+   "arm_energy": [
+    0.5165267970781637,
+    0.48345697702486184
+   ],
+   "power_ratio": 1.0001711821686001,
+   "power_ok": true,
+   "normalized": 0.9999981530548486,
+   "oor": []
+  },
+  "retuned": {
+   "meets": true,
+   "width": 1.7596818459496717,
+   "widths": [
+    1.757154269314924,
+    1.7651609412896505,
+    1.7567303272444406
+   ],
+   "width_ok": true,
+   "energy_ok": true,
+   "arm_energy": [
+    0.5165267712057019,
+    0.48345697702486184
+   ],
+   "power_ratio": 1.0031310778111593,
+   "power_ok": true,
+   "normalized": 0.999921645859608,
+   "oor": []
+  },
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true
+ }
+]

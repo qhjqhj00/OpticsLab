@@ -1,0 +1,117 @@
+{
+ "untuned": 3.73750742334596,
+ "untuned_stress": NaN,
+ "tuned": 1.1870143003167566,
+ "tuned_dG": 7.0,
+ "tuned_stress": 1.2446089597591101,
+ "tuned_stress_dG": 4.0,
+ "scan": [
+  [
+   -6.0,
+   7.836697609139567,
+   NaN
+  ],
+  [
+   -4.0,
+   NaN,
+   NaN
+  ],
+  [
+   -2.0,
+   NaN,
+   NaN
+  ],
+  [
+   0.0,
+   3.73750742334596,
+   NaN
+  ],
+  [
+   2.0,
+   1.4923823193421413,
+   1.539907807588558
+  ],
+  [
+   3.0,
+   1.323455135938275,
+   1.31539729427944
+  ],
+  [
+   3.5,
+   1.2865328437219432,
+   1.274454381958397
+  ],
+  [
+   4.0,
+   1.2584727087438903,
+   1.2446089597591101
+  ],
+  [
+   4.5,
+   1.2390671544017096,
+   1.320823521846857
+  ],
+  [
+   5.0,
+   1.2287585404422618,
+   1.298946802902113
+  ],
+  [
+   5.5,
+   1.2241749769200396,
+   1.3054142552452201
+  ],
+  [
+   6.0,
+   1.2269244140164421,
+   1.3259889223033194
+  ],
+  [
+   6.5,
+   1.2320209155210857,
+   1.344951188457344
+  ],
+  [
+   7.0,
+   1.1870143003167566,
+   1.3563294930863776
+  ],
+  [
+   8.0,
+   1.3495086057992012,
+   1.4107746079159067
+  ],
+  [
+   10.0,
+   1.699190423770536,
+   NaN
+  ],
+  [
+   12.0,
+   3.249575620308557,
+   NaN
+  ],
+  [
+   14.0,
+   3.6700551913988115,
+   NaN
+  ]
+ ],
+ "scan_errors": [],
+ "invalid": [
+  "a chirped arm is 41 ps long (> 35 ps: outside the validated regime)",
+  "drift: SFG width 0.19 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.26 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.27 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.28 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: a chirped arm is 35 ps long (> 35 ps: outside the validated regime)",
+  "drift: a chirped arm is 42 ps long (> 35 ps: outside the validated regime)",
+  "drift: a chirped arm is 56 ps long (> 35 ps: outside the validated regime)",
+  "drift: a chirped arm is 66 ps long (> 35 ps: outside the validated regime)",
+  "drift_small: a chirped arm is 39 ps long (> 35 ps: outside the validated regime)",
+  "drift_small: a chirped arm is 46 ps long (> 35 ps: outside the validated regime)"
+ ],
+ "naive": 84.9569091664792,
+ "naive_stress": 84.9569091663725,
+ "sec": 2998
+}

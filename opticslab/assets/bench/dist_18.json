@@ -1,0 +1,120 @@
+{
+ "untuned": 3.309957684615559,
+ "untuned_stress": NaN,
+ "tuned": 1.3076901694015153,
+ "tuned_dG": -0.5,
+ "tuned_stress": 5.5747332846428135,
+ "tuned_stress_dG": 11.5,
+ "scan": [
+  [
+   -1.0,
+   1.4181855299248127,
+   NaN
+  ],
+  [
+   -0.5,
+   1.3076901694015153,
+   NaN
+  ],
+  [
+   0.0,
+   3.309957684615559,
+   NaN
+  ],
+  [
+   0.5,
+   3.358033951020237,
+   NaN
+  ],
+  [
+   1.0,
+   3.42726950062206,
+   NaN
+  ],
+  [
+   2.0,
+   3.6849272039435164,
+   NaN
+  ],
+  [
+   4.0,
+   4.243322311431257,
+   NaN
+  ],
+  [
+   6.0,
+   NaN,
+   NaN
+  ],
+  [
+   8.0,
+   NaN,
+   NaN
+  ],
+  [
+   10.0,
+   4.900516940570621,
+   NaN
+  ],
+  [
+   11.0,
+   5.123277187062437,
+   NaN
+  ],
+  [
+   11.5,
+   5.007447669924052,
+   5.5747332846428135
+  ],
+  [
+   12.0,
+   4.839214839860991,
+   12.125361026666118
+  ],
+  [
+   12.5,
+   4.656833876693175,
+   12.243580064174845
+  ],
+  [
+   13.0,
+   4.500748237659233,
+   13.249180503212605
+  ],
+  [
+   14.0,
+   4.177457551400342,
+   19.661170354378555
+  ]
+ ],
+ "scan_errors": [
+  [
+   -6.0,
+   ""
+  ],
+  [
+   -4.0,
+   ""
+  ],
+  [
+   -2.0,
+   ""
+  ]
+ ],
+ "invalid": [
+  "SFG width 0.15 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "SFG width 0.18 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.15 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.17 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.19 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.20 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.22 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.31 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.32 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.41 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.57 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)"
+ ],
+ "naive": 81.15693778162313,
+ "naive_stress": 81.15693778146549,
+ "sec": 602
+}

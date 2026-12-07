@@ -1,0 +1,11 @@
+# local entry in refractiveindex.info format (formula 4), transcribed from vendor datasheets
+REFERENCES: |
+    Newlight Photonics, "alpha BBO properties", https://newlightphotonics.com/alpha-BBO-properties.html (retrieved 2026-11-18; λ in µm)
+    OPTIX / Alfa Chemistry, alpha-BBO product page, https://optix.alfa-chemistry.com/product/bbo-alpha-barium-borate-581824.html (same coefficients; ne constant given as 2.37153)
+    Neither page cites a primary measurement. Self-checked against the Newlight index table (9 wavelengths).
+COMMENTS: |
+    alpha-BaB2O4 (alpha-BBO), ordinary ray. Validity range not stated by the vendor; table covers 0.266-1.55 µm.
+DATA:
+  - type: formula 4
+    wavelength_range: 0.266 1.55
+    coefficients: 2.7471 0.01878 0 0.01822 1 0 0 0 1 -0.01354 2

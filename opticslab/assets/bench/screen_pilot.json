@@ -1,0 +1,170 @@
+[
+ {
+  "seed": 1,
+  "anchor": 1.393,
+  "naive": 85.3,
+  "valid": "16/16",
+  "window_mm": 6.0,
+  "arm_ps": [
+   20.2,
+   20.3
+  ],
+  "gd_ps": [
+   68.7,
+   69.2
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 2,
+  "anchor": 2.03,
+  "naive": 73.5,
+  "valid": "16/16",
+  "window_mm": 4.0,
+  "arm_ps": [
+   11.9,
+   12.0
+  ],
+  "gd_ps": [
+   40.7,
+   40.9
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 3,
+  "anchor": 2.143,
+  "naive": 72.2,
+  "valid": "15/15",
+  "window_mm": 4.0,
+  "arm_ps": [
+   10.9,
+   10.9
+  ],
+  "gd_ps": [
+   37.2,
+   37.2
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 4,
+  "anchor": 1.14,
+  "naive": 77.3,
+  "valid": "15/15",
+  "window_mm": 6.0,
+  "arm_ps": [
+   24.6,
+   24.8
+  ],
+  "gd_ps": [
+   83.7,
+   84.5
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 5,
+  "anchor": 3.896,
+  "naive": 82.9,
+  "valid": "9/16",
+  "window_mm": 1.0,
+  "arm_ps": [
+   20.1,
+   24.7
+  ],
+  "gd_ps": [
+   51.6,
+   63.1
+  ],
+  "S1": false,
+  "S2": true,
+  "S3": true,
+  "S4": false,
+  "S5": true,
+  "ok": false
+ },
+ {
+  "seed": 6,
+  "anchor": 1.347,
+  "naive": 74.1,
+  "valid": "16/16",
+  "window_mm": 4.0,
+  "arm_ps": [
+   19.3,
+   19.6
+  ],
+  "gd_ps": [
+   65.8,
+   66.9
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 7,
+  "anchor": 3.261,
+  "naive": 84.5,
+  "valid": "16/16",
+  "window_mm": 4.0,
+  "arm_ps": [
+   7.0,
+   7.0
+  ],
+  "gd_ps": [
+   23.8,
+   23.9
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ },
+ {
+  "seed": 8,
+  "anchor": 1.438,
+  "naive": 86.1,
+  "valid": "15/15",
+  "window_mm": 6.0,
+  "arm_ps": [
+   20.9,
+   21.1
+  ],
+  "gd_ps": [
+   71.3,
+   72.1
+  ],
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true,
+  "S5": true,
+  "ok": true
+ }
+]

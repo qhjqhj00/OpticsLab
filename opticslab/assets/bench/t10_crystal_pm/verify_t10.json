@@ -1,0 +1,47 @@
+[
+ {
+  "name": "V1 PM angle 1064 nm",
+  "ok": true,
+  "detail": "22.880\u00b0 vs 22.8\u00b0"
+ },
+ {
+  "name": "V2 PM angle 800 nm",
+  "ok": true,
+  "detail": "29.025\u00b0 vs \u224829.2\u00b0"
+ },
+ {
+  "name": "V3 walk-off 1064 nm",
+  "ok": true,
+  "detail": "3.193\u00b0 vs 3.19\u00b0"
+ },
+ {
+  "name": "V4 sinc\u00b2 vs coupled-wave integral",
+  "ok": true,
+  "detail": "max rel err 1.7e-09"
+ },
+ {
+  "name": "V5 plane-wave limit",
+  "ok": true,
+  "detail": "width ratio 1.00000"
+ },
+ {
+  "name": "V6 Fresnel normal incidence",
+  "ok": true,
+  "detail": "n_o=1.66137"
+ },
+ {
+  "name": "V7 Snell inverse",
+  "ok": true,
+  "detail": "25.997258823 vs 25.997258823"
+ },
+ {
+  "name": "V8 catalog mismatch bounded",
+  "ok": true,
+  "detail": "720:+0.211\u00b0, 800:+0.186\u00b0, 900:+0.116\u00b0, 980:+0.041\u00b0, 1030:-0.011\u00b0, 1050:-0.032\u00b0"
+ },
+ {
+  "name": "V9 validity (formal seeds)",
+  "ok": true,
+  "detail": "25 seeds"
+ }
+]

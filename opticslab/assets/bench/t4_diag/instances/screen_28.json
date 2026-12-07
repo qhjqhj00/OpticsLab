@@ -1,0 +1,76 @@
+[
+ {
+  "draw": 0,
+  "faults": [
+   {
+    "type": "pointing",
+    "arm": "B",
+    "elements": [
+     "MB1"
+    ],
+    "mag": 0.1635309755790812
+   }
+  ],
+  "faulted": {
+   "meets": false,
+   "width": 92.90773430876288,
+   "widths": [
+    92.90924391886801,
+    92.90708179507783,
+    92.9068772123428
+   ],
+   "width_ok": false,
+   "energy_ok": false,
+   "arm_energy": [
+    0.5270526693070997,
+    3.693365468829926e-08
+   ],
+   "power_ratio": 0.0,
+   "power_ok": false,
+   "normalized": 0.0,
+   "oor": []
+  },
+  "repaired": {
+   "meets": true,
+   "width": 1.398115964058282,
+   "widths": [
+    1.3942965811729664,
+    1.4014581992269086,
+    1.3985931117749715
+   ],
+   "width_ok": true,
+   "energy_ok": true,
+   "arm_energy": [
+    0.5270526693070997,
+    0.4715558028510224
+   ],
+   "power_ratio": 0.9804565888131501,
+   "power_ok": true,
+   "normalized": 0.9999495312998619,
+   "oor": []
+  },
+  "retuned": {
+   "meets": false,
+   "width": 92.98135236957508,
+   "widths": [
+    92.98224998232035,
+    92.98242209602176,
+    92.97938503038313
+   ],
+   "width_ok": false,
+   "energy_ok": false,
+   "arm_energy": [
+    0.5270526693070997,
+    3.693365468829926e-08
+   ],
+   "power_ratio": 0.0,
+   "power_ok": false,
+   "normalized": 0.0,
+   "oor": []
+  },
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true
+ }
+]

@@ -1,0 +1,40 @@
+{
+ "nominal": {
+  "amp_lines": 1600.0,
+  "amp_alpha": 65.48723724495625,
+  "amp_L": 550.0
+ },
+ "geometry": {
+  "X": [
+   -900.0,
+   75.0
+  ],
+  "g1": 850.0,
+  "roof_dist": 400.0,
+  "yB": 450.0,
+  "pa_x": 680.0,
+  "pb_x": 640.0,
+  "fold_y": -771.6177508786704
+ },
+ "as_built_validity": "a chirped arm spans 292 ps of group delay (> half the 262 ps window: it would alias; outside the validated regime)",
+ "gd_span_ps": [
+  292.2,
+  165.9
+ ],
+ "rerun_widths": [
+  NaN,
+  NaN,
+  NaN
+ ],
+ "final_out_of_range": [
+  "a chirped arm spans 292 ps of group delay (> half the 262 ps window: it would alias; outside the validated regime)"
+ ],
+ "width": NaN,
+ "fails": true,
+ "true": {
+  "amp_lines": 1600.0,
+  "amp_alpha": 64.5,
+  "amp_L": 700.95
+ },
+ "sec": 112
+}

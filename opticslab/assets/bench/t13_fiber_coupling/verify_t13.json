@@ -1,0 +1,39 @@
+{
+  "passed": 6,
+  "total": 6,
+  "all_ok": true,
+  "checks": [
+    {
+      "name": "perfect_match_unity",
+      "ok": true,
+      "eta": 1.0
+    },
+    {
+      "name": "kogelnik_waist_mismatch",
+      "ok": true,
+      "err": 2.220446049250313e-16
+    },
+    {
+      "name": "marcuse_lateral_offset",
+      "ok": true,
+      "err": 1.1102230246251565e-16
+    },
+    {
+      "name": "marcuse_angular_tilt",
+      "ok": true,
+      "err": 1.1102230246251565e-16
+    },
+    {
+      "name": "joyce_deloach_defocus",
+      "ok": true,
+      "err": 0.0
+    },
+    {
+      "name": "coupled_quadrature_agreement",
+      "ok": true,
+      "num": 0.4131383839,
+      "ana": 0.4131383839,
+      "err": 1.6431300764452317e-13
+    }
+  ]
+}

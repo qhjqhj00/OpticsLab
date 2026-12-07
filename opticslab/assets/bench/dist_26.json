@@ -1,0 +1,119 @@
+{
+ "untuned": 8.19095142513955,
+ "untuned_stress": NaN,
+ "tuned": 2.749174585125729,
+ "tuned_dG": -3.0,
+ "tuned_stress": 2.6422956726928533,
+ "tuned_stress_dG": -3.0,
+ "scan": [
+  [
+   -6.0,
+   37.124534969157445,
+   19.948701959174894
+  ],
+  [
+   -4.0,
+   NaN,
+   NaN
+  ],
+  [
+   -3.0,
+   2.749174585125729,
+   2.6422956726928533
+  ],
+  [
+   -2.5,
+   3.4747044706709858,
+   2.942164456571239
+  ],
+  [
+   -2.0,
+   4.27341784314073,
+   8.703090794642776
+  ],
+  [
+   -1.5,
+   4.989348856436361,
+   NaN
+  ],
+  [
+   -1.0,
+   6.298077464427479,
+   NaN
+  ],
+  [
+   0.0,
+   8.19095142513955,
+   NaN
+  ],
+  [
+   1.0,
+   3.592169632691366,
+   NaN
+  ],
+  [
+   1.5,
+   4.0202766867817745,
+   23.650064057681448
+  ],
+  [
+   2.0,
+   4.263303218725923,
+   NaN
+  ],
+  [
+   2.5,
+   4.412093705318209,
+   NaN
+  ],
+  [
+   3.0,
+   4.547259333855133,
+   36.656739092733915
+  ],
+  [
+   4.0,
+   NaN,
+   NaN
+  ],
+  [
+   6.0,
+   53.549507639368436,
+   NaN
+  ],
+  [
+   8.0,
+   42.4859692201729,
+   39.940374185557936
+  ],
+  [
+   10.0,
+   55.06062791307826,
+   NaN
+  ],
+  [
+   12.0,
+   38.19154587973875,
+   27.933465127675543
+  ],
+  [
+   14.0,
+   25.795595322998754,
+   11.242093679749814
+  ]
+ ],
+ "scan_errors": [],
+ "invalid": [
+  "SFG width 0.21 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "a chirped arm is 46 ps long (> 35 ps: outside the validated regime)",
+  "drift: SFG width 0.16 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.17 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.19 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.20 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.22 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)",
+  "drift: SFG width 0.31 cm\u207b\u00b9 is below the simulator's spectral resolution (5 bins)"
+ ],
+ "naive": 72.1150501302812,
+ "naive_stress": 72.11505012971004,
+ "sec": 1850
+}

@@ -1,0 +1,504 @@
+{
+ "seed": 34,
+ "stratum": [
+  "phase_matching",
+  "clipping"
+ ],
+ "draw": 0,
+ "faults": [
+  {
+   "type": "phase_matching",
+   "arm": null,
+   "elements": [
+    "X"
+   ],
+   "mag": 1.352711517589314
+  },
+  {
+   "type": "clipping",
+   "arm": "B",
+   "elements": [
+    "PB"
+   ],
+   "mag": -3.3286239505842357,
+   "dxy": [
+    -2.711953175237378,
+    1.9300381808977007
+   ]
+  }
+ ],
+ "notebook": {
+  "port": "uncompressed",
+  "layout": [
+   {
+    "id": "BS",
+    "item": "beamsplitter_50_50",
+    "x": -1000,
+    "y": -300.0,
+    "normal_deg": 135.001,
+    "settings": {}
+   },
+   {
+    "id": "MB",
+    "item": "mirror_1in",
+    "x": -1000,
+    "y": 450.0,
+    "normal_deg": -44.967,
+    "settings": {}
+   },
+   {
+    "id": "AG1",
+    "item": "grating_1500lpmm_100x50",
+    "x": 850.0000000000001,
+    "y": -300.0,
+    "normal_deg": -117.113,
+    "settings": {}
+   },
+   {
+    "id": "AG2",
+    "item": "grating_1500lpmm_100x50",
+    "x": 28.028665725514998,
+    "y": -634.2335227033527,
+    "normal_deg": 62.87,
+    "settings": {}
+   },
+   {
+    "id": "ARF",
+    "item": "roof_mirror",
+    "x": 428.0272260146317,
+    "y": -633.16031879268,
+    "normal_deg": -179.846,
+    "settings": {}
+   },
+   {
+    "id": "BG1",
+    "item": "grating_1500lpmm_100x50",
+    "x": 849.9961442458244,
+    "y": 446.896854569539,
+    "normal_deg": 242.816,
+    "settings": {}
+   },
+   {
+    "id": "BG2",
+    "item": "grating_1500lpmm_100x50",
+    "x": -138.6207887636932,
+    "y": 46.3078549446401,
+    "normal_deg": 62.792,
+    "settings": {}
+   },
+   {
+    "id": "BRF",
+    "item": "roof_mirror",
+    "x": 261.37871927614583,
+    "y": 46.93520483645246,
+    "normal_deg": -179.91,
+    "settings": {}
+   },
+   {
+    "id": "PA",
+    "item": "pickoff_D_halfin",
+    "x": 680.0,
+    "y": -300.0,
+    "normal_deg": -44.981,
+    "settings": {}
+   },
+   {
+    "id": "U1",
+    "item": "mirror_1in",
+    "x": 680.2693510345598,
+    "y": -618.3935572991775,
+    "normal_deg": 44.943,
+    "settings": {}
+   },
+   {
+    "id": "U2",
+    "item": "mirror_1in",
+    "x": 760.2698481892735,
+    "y": -618.7599609331102,
+    "normal_deg": 134.879,
+    "settings": {}
+   },
+   {
+    "id": "PB",
+    "item": "pickoff_D_halfin",
+    "x": 639.9964684607769,
+    "y": 447.15778566186856,
+    "normal_deg": -35.457,
+    "settings": {}
+   },
+   {
+    "id": "MA1",
+    "item": "mirror_1in",
+    "x": 761.342712101107,
+    "y": 234.9983828894059,
+    "normal_deg": -135.285,
+    "settings": {}
+   },
+   {
+    "id": "MB1",
+    "item": "mirror_1in",
+    "x": 699.9594832931595,
+    "y": 274.9871247971076,
+    "normal_deg": 145.035,
+    "settings": {}
+   },
+   {
+    "id": "X",
+    "item": "BBO_typeI_1.0mm_cut23.4",
+    "x": -899.9942589176791,
+    "y": 250.61833881921993,
+    "normal_deg": -0.532,
+    "settings": {
+     "tilt_deg": 0.2600000000000021
+    }
+   }
+  ],
+  "sfg_spectrum_fwhm_cm1": 1.586,
+  "sfg_power_au": {
+   "sfg_power_au": 0.000291,
+   "note": "relative units: absolute SFG efficiency is not modelled"
+  },
+  "arm_A_power_after_MA1": {
+   "pass_1": {
+    "power_mW": 522.627
+   }
+  },
+  "arm_A_cross_correlator_after_MA1": {
+   "pass_1": {
+    "arrival_fs": {
+     "1025.0": 7068.28056022848,
+     "1030.0": -4723.263837146925,
+     "1035.0": -16894.40328666349
+    }
+   }
+  },
+  "arm_B_power_after_MB1": {
+   "pass_1": {
+    "power_mW": 476.852
+   }
+  },
+  "arm_B_cross_correlator_after_MB1": {
+   "pass_1": {
+    "arrival_fs": {
+     "1025.0": -7082.855563552838,
+     "1030.0": 4738.746526106013,
+     "1035.0": 16944.737634620138
+    }
+   }
+  }
+ },
+ "reference": {
+  "width_cm1": 1.5858872068480803,
+  "widths": [
+   1.5851714964446728,
+   1.5896466756603331,
+   1.5828434484392346
+  ],
+  "reasons": [],
+  "power": 0.00029360560995310815,
+  "arm_energy": [
+   0.5239720318218879,
+   0.4760086654213997
+  ],
+  "naive_cm1": 84.01113523294286
+ },
+ "screen": {
+  "draw": 0,
+  "faults": [
+   {
+    "type": "phase_matching",
+    "arm": null,
+    "elements": [
+     "X"
+    ],
+    "mag": 1.352711517589314
+   },
+   {
+    "type": "clipping",
+    "arm": "B",
+    "elements": [
+     "PB"
+    ],
+    "mag": -3.3286239505842357,
+    "dxy": [
+     -2.711953175237378,
+     1.9300381808977007
+    ]
+   }
+  ],
+  "faulted": {
+   "meets": false,
+   "width": NaN,
+   "widths": [
+    NaN,
+    NaN,
+    NaN
+   ],
+   "width_ok": false,
+   "energy_ok": true,
+   "arm_energy": [
+    0.5239720318218879,
+    0.35060555068748683
+   ],
+   "power_ratio": 3.130009032728704e-08,
+   "power_ok": false,
+   "normalized": 0.0,
+   "oor": [
+    "no measurable SFG signal (peak below 1e-3 of the expert layout's)"
+   ]
+  },
+  "repaired": {
+   "meets": true,
+   "width": 1.5851151859181603,
+   "widths": [
+    1.5856950722954934,
+    1.5865972967912967,
+    1.5830531886676908
+   ],
+   "width_ok": true,
+   "energy_ok": true,
+   "arm_energy": [
+    0.5239720318218879,
+    0.4760086691986208
+   ],
+   "power_ratio": 0.9923533064520221,
+   "power_ok": true,
+   "normalized": 1.0,
+   "oor": []
+  },
+  "retuned": {
+   "meets": false,
+   "width": 1.5926178932944215,
+   "widths": [
+    1.59017829237564,
+    1.5947019326376903,
+    1.5929734548699344
+   ],
+   "width_ok": true,
+   "energy_ok": true,
+   "arm_energy": [
+    0.5239722961972753,
+    0.35060555068748683
+   ],
+   "power_ratio": 0.02836819070393675,
+   "power_ok": false,
+   "normalized": 0.0,
+   "oor": []
+  },
+  "S1": true,
+  "S2": true,
+  "S3": true,
+  "S4": true
+ },
+ "redraws": 0,
+ "state": {
+  "port": "uncompressed",
+  "elements": {
+   "BS": {
+    "item": "beamsplitter_50_50",
+    "x": -999.9609785820246,
+    "y": -300.12186289723525,
+    "normal": 2.356756910076371,
+    "params": {
+     "T": 0.523983319788611
+    },
+    "requested": {
+     "x": -1000,
+     "y": -300.0
+    },
+    "requested_normal": 135.0014902662282
+   },
+   "MB": {
+    "item": "mirror_1in",
+    "x": -999.901919376471,
+    "y": 449.97634712229006,
+    "normal": -0.7854570086584078,
+    "params": {},
+    "requested": {
+     "x": -1000,
+     "y": 450.0
+    },
+    "requested_normal": -44.967409421920685
+   },
+   "AG1": {
+    "item": "grating_1500lpmm_100x50",
+    "x": 849.7983943337097,
+    "y": -299.9446741882821,
+    "normal": -2.0443103808742507,
+    "params": {
+     "lines_mm": 1500.5527291382648
+    },
+    "requested": {
+     "x": 850.0000000000001,
+     "y": -300.0
+    },
+    "requested_normal": -117.1128115114906
+   },
+   "AG2": {
+    "item": "grating_1500lpmm_100x50",
+    "x": 27.85111008976361,
+    "y": -634.0883726541686,
+    "normal": 1.0973057505147943,
+    "params": {
+     "lines_mm": 1499.3872324630813
+    },
+    "requested": {
+     "x": 28.028665725514998,
+     "y": -634.2335227033527
+    },
+    "requested_normal": 62.8696431611236
+   },
+   "ARF": {
+    "item": "roof_mirror",
+    "x": 427.9134499742034,
+    "y": -632.9514065642126,
+    "normal": -3.1387781476625047,
+    "params": {
+     "drop_mm": 15.0
+    },
+    "requested": {
+     "x": 428.0272260146317,
+     "y": -633.16031879268
+    },
+    "requested_normal": -179.8462746789704
+   },
+   "BG1": {
+    "item": "grating_1500lpmm_100x50",
+    "x": 850.2143559679876,
+    "y": 446.9957537342517,
+    "normal": 4.237513435144988,
+    "params": {
+     "lines_mm": 1500.5332267220285
+    },
+    "requested": {
+     "x": 849.9961442458244,
+     "y": 446.896854569539
+    },
+    "requested_normal": 242.81599674697688
+   },
+   "BG2": {
+    "item": "grating_1500lpmm_100x50",
+    "x": -137.04821108615357,
+    "y": 48.85122005711912,
+    "normal": 1.0963970121914024,
+    "params": {
+     "lines_mm": 1499.8459054153218
+    },
+    "requested": {
+     "x": -138.6207887636932,
+     "y": 46.3078549446401
+    },
+    "requested_normal": 62.79163546379132
+   },
+   "BRF": {
+    "item": "roof_mirror",
+    "x": 262.7112641582855,
+    "y": 49.506899439528084,
+    "normal": -3.1405145342362557,
+    "params": {
+     "drop_mm": 15.0
+    },
+    "requested": {
+     "x": 261.37871927614583,
+     "y": 46.93520483645246
+    },
+    "requested_normal": -179.91013871046275
+   },
+   "PA": {
+    "item": "pickoff_D_halfin",
+    "x": 679.7837520543189,
+    "y": -300.05295139200484,
+    "normal": -0.7847370055177417,
+    "params": {
+     "level": "lower"
+    },
+    "requested": {
+     "x": 680.0,
+     "y": -300.0
+    },
+    "requested_normal": -44.98106587335912
+   },
+   "U1": {
+    "item": "mirror_1in",
+    "x": 680.43366188004,
+    "y": -618.4707411947347,
+    "normal": 0.7843925261709755,
+    "params": {},
+    "requested": {
+     "x": 680.2693510345598,
+     "y": -618.3935572991775
+    },
+    "requested_normal": 44.9431339894895
+   },
+   "U2": {
+    "item": "mirror_1in",
+    "x": 760.4294057014454,
+    "y": -618.7353132021689,
+    "normal": 2.3540622846837107,
+    "params": {},
+    "requested": {
+     "x": 760.2698481892735,
+     "y": -618.7599609331102
+    },
+    "requested_normal": 134.8789052584046
+   },
+   "PB": {
+    "item": "pickoff_D_halfin",
+    "x": 637.4244498165815,
+    "y": 449.24602916809056,
+    "normal": -0.6185208138727896,
+    "params": {
+     "level": "lower"
+    },
+    "requested": {
+     "x": 639.9964684607769,
+     "y": 447.15778566186856
+    },
+    "requested_normal": -35.45735472032677
+   },
+   "MA1": {
+    "item": "mirror_1in",
+    "x": 761.1924534149488,
+    "y": 235.34552861042215,
+    "normal": -2.361180446297543,
+    "params": {},
+    "requested": {
+     "x": 761.342712101107,
+     "y": 234.9983828894059
+    },
+    "requested_normal": -135.2851680234654
+   },
+   "MB1": {
+    "item": "mirror_1in",
+    "x": 700.0570101686046,
+    "y": 274.7894818680655,
+    "normal": 2.531326157784823,
+    "params": {},
+    "requested": {
+     "x": 699.9594832931595,
+     "y": 274.9871247971076
+    },
+    "requested_normal": 145.0349107655003
+   },
+   "X": {
+    "item": "BBO_typeI_1.0mm_cut23.4",
+    "x": -899.652502839899,
+    "y": 250.33243871841555,
+    "normal": -0.009557609166316842,
+    "params": {
+     "material": "BBO",
+     "thickness": 0.9946638074317322,
+     "cut_deg": 23.227668430230963,
+     "cut_deg_true": 24.54509716359288,
+     "merge": true,
+     "tilt_deg": 0.2600000000000021
+    },
+    "requested": {
+     "x": -899.9942589176791,
+     "y": 250.61833881921993
+    },
+    "requested_normal": -0.5319580866701373
+   }
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+  "passed": 7,
+  "total": 7,
+  "all_ok": true,
+  "checks": [
+    {
+      "name": "noll_orthonormality",
+      "ok": true,
+      "max_err": 4.218847493575595e-15
+    },
+    {
+      "name": "analytic_gradients_vs_fd",
+      "ok": true,
+      "max_err": 1.1455081327937933e-09
+    },
+    {
+      "name": "zernike_rotation_equivariance",
+      "ok": true,
+      "max_err": 1.7763568394002505e-15
+    },
+    {
+      "name": "airy_disk_diffraction_limit",
+      "ok": true,
+      "strehl0": 1.0,
+      "first_min_ld": 1.25,
+      "ee_airy": 0.8381
+    },
+    {
+      "name": "marechal_small_aberration",
+      "ok": true,
+      "strehl_fft": 0.9605,
+      "strehl_marechal": 0.96079,
+      "abs_err": 0.00029
+    },
+    {
+      "name": "sh_wfs_slope_reconstruction",
+      "ok": true,
+      "n_lenslets": 60,
+      "cond_G": 2.048,
+      "rec_err": 1.1064000509094923e-15
+    },
+    {
+      "name": "parseval_energy_conservation",
+      "ok": true,
+      "rel_err": 1.7499023063916042e-16,
+      "strehl_aberrated": 0.3205
+    }
+  ]
+}

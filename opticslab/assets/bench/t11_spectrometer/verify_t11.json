@@ -1,0 +1,37 @@
+[
+ {
+  "name": "V1 dispersion vs grating equation",
+  "ok": true,
+  "detail": "2.201928 vs 2.201930 nm/mm"
+ },
+ {
+  "name": "V2 slit \u2297 blur closed form",
+  "ok": true,
+  "detail": "max rel err 1.8e-04"
+ },
+ {
+  "name": "V3 NIST lines",
+  "ok": true,
+  "detail": "https://physics.nist.gov/PhysRefData/Handbook/Tables/mercurytable2.htm"
+ },
+ {
+  "name": "V4 blaze",
+  "ok": true,
+  "detail": "\u03b71(900)=0.497"
+ },
+ {
+  "name": "V5 throughput \u221d min(slit) without blur",
+  "ok": true,
+  "detail": "[38468, 39092, 39092]"
+ },
+ {
+  "name": "V6 2nd-order ghost and order sorting",
+  "ok": true,
+  "detail": "Hg 253.65 nm in 2nd order: 36586/s \u2192 20/s with GG395"
+ },
+ {
+  "name": "V7 formal seeds: lines visible",
+  "ok": true,
+  "detail": "25 seeds"
+ }
+]
