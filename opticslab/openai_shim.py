@@ -6,6 +6,7 @@ vLLM, SGLang, OpenRouter, DeepSeek, etc.) without bundling `openai`, `httpx`, or
 """
 from __future__ import annotations
 
+import email.utils
 import json
 import sys
 import time
@@ -13,6 +14,11 @@ import types
 import urllib.error
 import urllib.request
 from typing import Any
+
+# Provider-specific fields that must be sent back unchanged in the assistant message for multi-turn tool
+# use to keep working (Gemini `extra_content.google.thought_signature`, OpenRouter `reasoning_details`).
+_ECHO_MESSAGE_FIELDS = ("reasoning_details", "extra_content")
+_ECHO_TOOL_CALL_FIELDS = ("extra_content",)
 
 
 class _FunctionCall:
@@ -25,17 +31,20 @@ class _FunctionCall:
 
 
 class _ToolCall:
-    def __init__(self, id: str, name: str, arguments: str, type: str = "function"):
+    def __init__(self, id: str, name: str, arguments: str, type: str = "function", extra: dict[str, Any] | None = None):
         self.id = id
         self.type = type
         self.function = _FunctionCall(name=name, arguments=arguments)
+        self._extra = dict(extra or {})
 
     def model_dump(self, exclude_none: bool = False) -> dict[str, Any]:
-        return {
+        d = {
             "id": self.id,
             "type": self.type,
             "function": self.function.model_dump(exclude_none=exclude_none),
         }
+        d.update(self._extra)
+        return d
 
 
 class _Message:
@@ -52,6 +61,7 @@ class _Message:
                     name=(tc.get("function") or {}).get("name", ""),
                     arguments=(tc.get("function") or {}).get("arguments", "{}"),
                     type=tc.get("type", "function"),
+                    extra={k: tc[k] for k in _ECHO_TOOL_CALL_FIELDS if tc.get(k) is not None},
                 )
                 for i, tc in enumerate(tcs)
             ]
@@ -69,6 +79,9 @@ class _Message:
             d["tool_calls"] = None
         if self.reasoning_content is not None:
             d["reasoning_content"] = self.reasoning_content
+        for k in _ECHO_MESSAGE_FIELDS:
+            if self._raw.get(k) is not None:
+                d[k] = self._raw[k]
         return d
 
 
@@ -100,6 +113,25 @@ class _ChatCompletion:
         self.model = raw.get("model", "")
         self.choices = [_Choice(c) for c in (raw.get("choices") or [])]
         self.usage = _Usage(raw["usage"]) if isinstance(raw.get("usage"), dict) else None
+
+
+def _retry_after_seconds(headers: Any) -> float | None:
+    """Parse a `Retry-After` header (delta-seconds or HTTP-date)."""
+    value = headers.get("Retry-After") if headers is not None else None
+    if not value:
+        return None
+    value = value.strip()
+    try:
+        return max(0.0, float(value))
+    except ValueError:
+        pass
+    try:
+        when = email.utils.parsedate_to_datetime(value)
+    except (TypeError, ValueError):
+        return None
+    if when is None:
+        return None
+    return max(0.0, when.timestamp() - time.time())
 
 
 class OpenAIHTTPError(RuntimeError):
@@ -148,7 +180,11 @@ class _Completions:
                     pass
                 last_err = OpenAIHTTPError(e.code, body or str(e), body=body)
                 if e.code in (429, 500, 502, 503, 504) and attempt < max_retries:
-                    time.sleep(min(2.0 * (2**attempt), 20.0))
+                    delay = min(2.0 * (2**attempt), 20.0)
+                    retry_after = _retry_after_seconds(e.headers)
+                    if retry_after is not None:  # honour the provider's hint, within reason
+                        delay = min(max(delay, retry_after), 120.0)
+                    time.sleep(delay)
                     continue
                 raise last_err from e
             except Exception as e:
