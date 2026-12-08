@@ -13,12 +13,15 @@ PYTHON_BIN="${PYTHON_BIN:-python3}"
 export PATH="$(dirname "$(command -v "$PYTHON_BIN")"):$PATH"
 OUT_DIR="${OUT_DIR:-$ROOT/dist}"
 OUT_NAME="${OUT_NAME:-opticslab-env}"
+VERSION="$(sed -n 's/^__version__ = "\(.*\)"/\1/p' "$ROOT/opticslab/__init__.py")"
+[ -n "$VERSION" ] || { echo "[build_binary] cannot read __version__ from opticslab/__init__.py" >&2; exit 1; }
 
 mkdir -p "$OUT_DIR"
 
 echo "[build_binary] Root: $ROOT"
 echo "[build_binary] Python: $("$PYTHON_BIN" --version)"
-echo "[build_binary] Nuitka: $("$PYTHON_BIN" -m nuitka --version | head -n 1)"
+echo "[build_binary] Nuitka: $("$PYTHON_BIN" -m nuitka --version 2>/dev/null | sed -n 1p)"
+echo "[build_binary] OpticsLab version: $VERSION"
 
 cd "$ROOT"
 
@@ -32,7 +35,7 @@ fi
   --static-libpython=no \
   --assume-yes-for-downloads \
   --jobs="$(nproc 2>/dev/null || sysctl -n hw.ncpu 2>/dev/null || echo 4)" \
-  --onefile-tempdir-spec="{CACHE_DIR}/opticslab-env/0.3.0" \
+  --onefile-tempdir-spec="{CACHE_DIR}/opticslab-env/${VERSION}" \
   --output-dir="$OUT_DIR" \
   --output-filename="$OUT_NAME" \
   --include-package=opticslab \
