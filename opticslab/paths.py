@@ -22,6 +22,9 @@ MANIFEST_FILES = {
 
 SMOKE3_IDS = ["T2_101", "T5_532", "T9_901"]
 
+# Split names accepted by the CLI and the HTTP API (`lite200` is a legacy alias of `eval200`).
+SPLIT_NAMES = ("eval200", "train800", "smoke3", "lite200")
+
 TOPIC_MAX_TURNS = {
     "T1": 160,
     "T2": 120,

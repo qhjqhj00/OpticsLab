@@ -12,7 +12,8 @@ import tempfile
 from pathlib import Path
 from typing import Any
 
-from .mcp_server import EvalMCPServer
+from . import __version__
+from .mcp_server import EvalMCPServer, negotiate_protocol_version, tool_arguments_error
 
 
 def run_stdio_server(task_id: str, runs_dir: str | None = None, run_tag: str = "stdio_interactive") -> int:
@@ -60,12 +61,18 @@ def run_stdio_server(task_id: str, runs_dir: str | None = None, run_tag: str = "
                 write_msg({"jsonrpc": "2.0", "id": None, "error": {"code": -32700, "message": str(e)}})
                 continue
 
+            if not isinstance(req, dict):
+                write_msg({"jsonrpc": "2.0", "id": None, "error": {"code": -32600, "message": "Invalid Request"}})
+                continue
             method = req.get("method", "")
             req_id = req.get("id")
             params = req.get("params") or {}
+            if not isinstance(params, dict):
+                write_msg({"jsonrpc": "2.0", "id": req_id, "error": {"code": -32602, "message": "params must be an object"}})
+                continue
 
             if method == "initialize":
-                proto = params.get("protocolVersion") or "2025-03-26"
+                proto = negotiate_protocol_version(params.get("protocolVersion"))
                 write_msg(
                     {
                         "jsonrpc": "2.0",
@@ -73,7 +80,7 @@ def run_stdio_server(task_id: str, runs_dir: str | None = None, run_tag: str = "
                         "result": {
                             "protocolVersion": proto,
                             "capabilities": {"tools": {"listChanged": False}},
-                            "serverInfo": {"name": f"opticslab-{task_id}", "version": "0.3.0"},
+                            "serverInfo": {"name": f"opticslab-{task_id}", "version": __version__},
                             "instructions": f"{sess.system_prompt}\n\n{sess.user_prompt}",
                         },
                     }
@@ -86,7 +93,18 @@ def run_stdio_server(task_id: str, runs_dir: str | None = None, run_tag: str = "
                 write_msg({"jsonrpc": "2.0", "id": req_id, "result": {"tools": [brief_tool] + sess.mcp_tools}})
             elif method == "tools/call":
                 name = params.get("name", "")
-                args = params.get("arguments") or {}
+                args = params.get("arguments")
+                bad_args = tool_arguments_error(args)
+                if bad_args is not None:
+                    write_msg(
+                        {
+                            "jsonrpc": "2.0",
+                            "id": req_id,
+                            "result": {"content": [{"type": "text", "text": bad_args}], "isError": True},
+                        }
+                    )
+                    continue
+                args = args or {}
                 if name == "lab_task_brief":
                     text = json.dumps(
                         {
