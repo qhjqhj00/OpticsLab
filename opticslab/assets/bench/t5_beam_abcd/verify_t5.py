@@ -19,6 +19,8 @@ Checks:
 import math, sys
 import numpy as np
 
+_trapezoid = getattr(np, "trapezoid", None) or np.trapz  # np.trapezoid is numpy >= 2.0 only
+
 
 def q_from_waist(w0_mm, z0_mm, z_mm, lam_mm):
     zR = math.pi * (w0_mm ** 2) / lam_mm
@@ -86,7 +88,7 @@ def numeric_overlap_2d(q1, q2, lam_mm):
     r = np.linspace(0.0, rmax, 20000)
     psi1 = math.sqrt(2.0 / math.pi) / w1 * np.exp(-1j * k * r ** 2 / (2.0 * q1))
     psi2 = math.sqrt(2.0 / math.pi) / w2 * np.exp(-1j * k * r ** 2 / (2.0 * q2))
-    amp = np.trapezoid(psi1 * np.conj(psi2) * 2.0 * math.pi * r, r)
+    amp = _trapezoid(psi1 * np.conj(psi2) * 2.0 * math.pi * r, r)
     return float(abs(amp) ** 2)
 
 
@@ -143,7 +145,7 @@ def run_all_checks():
     # 5. Aperture transmission vs radial quadrature
     w_ap, rap = 6.0, 12.7
     r = np.linspace(0.0, rap, 20000)
-    t_num = float(np.trapezoid((2.0 / (math.pi * w_ap ** 2)) * np.exp(-2 * r ** 2 / w_ap ** 2) * 2 * math.pi * r, r))
+    t_num = float(_trapezoid((2.0 / (math.pi * w_ap ** 2)) * np.exp(-2 * r ** 2 / w_ap ** 2) * 2 * math.pi * r, r))
     t_an = 1.0 - math.exp(-2.0 * (rap / w_ap) ** 2)
     checks.append(("Circular aperture transmission vs quadrature", abs(t_an - t_num) < 1e-7,
                    f"an={t_an:.8f} vs num={t_num:.8f}"))

@@ -1,6 +1,8 @@
 """T10 physics verification (run: python verify_t10.py; all checks must pass)."""
 import json, math, os, sys
 import numpy as np
+
+_trapezoid = getattr(np, "trapezoid", None) or np.trapz  # np.trapezoid is numpy >= 2.0 only
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path[:0] = [HERE]
 import env_t10 as E   # noqa: E402
@@ -19,7 +21,7 @@ check("V3 walk-off 1064 nm", abs(abs(rho) - 3.19) <= 0.1, f"{abs(rho):.3f}° vs 
 
 # V4: sinc² law vs numerical integration of the undepleted coupled-wave equation dA2/dz = exp(iΔk z)
 L = 0.8; dks = np.linspace(-20, 20, 81); z = np.linspace(0, L, 20001)
-num = [abs(np.trapezoid(np.exp(1j * dk * z), z)) ** 2 for dk in dks]
+num = [abs(_trapezoid(np.exp(1j * dk * z), z)) ** 2 for dk in dks]
 ana = [L ** 2 * (np.sinc(dk * L / 2 / np.pi)) ** 2 for dk in dks]
 err = max(abs(a - b) for a, b in zip(num, ana)) / L ** 2
 check("V4 sinc² vs coupled-wave integral", err < 1e-6, f"max rel err {err:.1e}")
